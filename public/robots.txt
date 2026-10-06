@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://expcalc.example.com/sitemap.xml
