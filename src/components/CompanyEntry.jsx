@@ -22,7 +22,7 @@ export function CompanyEntry({
 
       <div className="company-fields">
         <div className="field">
-          <label htmlFor={`${company.id}-company`}>Company / Employer</label>
+          <label htmlFor={`${company.id}-company`}>Company / Employer (optional)</label>
           <input
             id={`${company.id}-company`}
             name={`company-${index + 1}`}
@@ -81,8 +81,8 @@ export function CompanyEntry({
             onChange={(event) => onChange({ lwd: event.target.value })}
           />
           {company.present ? (
-            <p className="field-help" id={presentHelpId}>
-              This job is current. Today’s date will be used.
+            <p className="sr-only" id={presentHelpId}>
+              Present selected. Today’s date is used as the last working date.
             </p>
           ) : null}
           {errors.lwd ? (
@@ -93,12 +93,19 @@ export function CompanyEntry({
         </div>
 
         <div className="field field-present">
+          <span className="field-present-spacer" aria-hidden="true">
+            Present
+          </span>
           <label className="present-toggle" htmlFor={`${company.id}-present`}>
             <input
               id={`${company.id}-present`}
               type="checkbox"
               checked={company.present}
-              onChange={(event) => onChange({ present: event.target.checked })}
+              onChange={(event) => {
+                const present = event.target.checked
+                // Checking Present auto-fills today's date into Last Working Date.
+                onChange(present ? { present: true, lwd: todayIso } : { present: false })
+              }}
             />
             <span>Present</span>
           </label>

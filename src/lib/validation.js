@@ -6,9 +6,8 @@ export function validateCompany(company, today) {
   const errors = {}
   const name = company.company.trim()
 
-  if (!name) {
-    errors.company = 'Please enter the company or employer name.'
-  } else if (name.length > 100) {
+  // Company / employer name is optional.
+  if (name.length > 100) {
     errors.company = 'Please use 100 characters or fewer for the company name.'
   }
 

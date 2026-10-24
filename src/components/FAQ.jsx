@@ -1,24 +1,39 @@
 import { useState } from 'react'
 import { faqItems } from '../content/faq.js'
-import { IconHelp, IconPlus } from './Icons.jsx'
+import { IconArrow, IconHelp, IconPlus } from './Icons.jsx'
+
+const PREVIEW = 5
 
 export function FAQ() {
   const [openIndex, setOpenIndex] = useState(null)
+  const [showAll, setShowAll] = useState(false)
+  const visible = showAll ? faqItems : faqItems.slice(0, PREVIEW)
 
   return (
     <section className="section" id="faq" aria-labelledby="faq-title">
       <div className="container">
+        <div className="faq-intro">
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+          <p>Answers about work experience, anniversaries, salary changes, notice periods, and career gaps.</p>
+          {!showAll && faqItems.length > PREVIEW ? (
+            <button type="button" className="btn btn-secondary" onClick={() => setShowAll(true)}>
+              View All FAQs
+              <IconArrow size={16} />
+            </button>
+          ) : null}
+        </div>
+
         <div className="faq-card">
           <div className="section-heading">
-            <h2 id="faq-title">
+            <p className="faq-card-title">
               <span className="heading-icon" aria-hidden="true">
                 <IconHelp />
               </span>
-              Frequently Asked Questions
-            </h2>
+              Common questions
+            </p>
           </div>
           <div className="faq-list">
-            {faqItems.map((item, index) => {
+            {visible.map((item, index) => {
               const open = openIndex === index
               const panelId = `faq-panel-${index}`
               const buttonId = `faq-button-${index}`

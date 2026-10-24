@@ -173,13 +173,115 @@ export function LogoMark({ size = 36 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
       <rect width="32" height="32" rx="9" fill="currentColor" />
-      <rect x="7" y="6.5" width="18" height="6" rx="2" fill="#fff" />
-      <circle cx="11" cy="17.5" r="1.5" fill="#fff" />
-      <circle cx="16" cy="17.5" r="1.5" fill="#fff" />
-      <circle cx="21" cy="17.5" r="1.5" fill="#fff" />
-      <circle cx="11" cy="23" r="1.5" fill="#fff" />
-      <circle cx="16" cy="23" r="1.5" fill="#fff" />
-      <circle cx="21" cy="23" r="1.5" fill="#fff" />
+      <path
+        d="M11 11.5V10a2.5 2.5 0 0 1 2.5-2.5h5A2.5 2.5 0 0 1 21 10v1.5"
+        fill="none"
+        stroke="#fff"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+      />
+      <rect x="7.5" y="11.5" width="17" height="12" rx="2.5" fill="#fff" />
+      <rect x="13" y="15.5" width="6" height="3.2" rx="1.2" fill="currentColor" />
     </svg>
+  )
+}
+
+export function IconCalendar({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <rect x="4" y="5" width="16" height="15" rx="2" {...stroke} />
+      <path d="M8 3.5v3M16 3.5v3M4 10h16" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconAnniversary({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <rect x="4" y="5" width="16" height="15" rx="2" {...stroke} />
+      <path d="M8 3.5v3M16 3.5v3M4 10h16" {...stroke} />
+      <path d="M12 13.2l.7 1.5 1.6.2-1.2 1.1.3 1.6L12 16.8l-1.4.8.3-1.6-1.2-1.1 1.6-.2.7-1.5z" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconChart({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M4 18V6M4 18h16" {...stroke} />
+      <path d="M8 14l3.5-4 3 2.5L18 7" {...stroke} />
+      <path d="M15.5 7H18v2.5" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconNotice({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <circle cx="12" cy="12" r="8" {...stroke} />
+      <path d="M12 8v4.5l3 1.5" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconGap({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <circle cx="6" cy="12" r="2.5" {...stroke} />
+      <circle cx="18" cy="7" r="2.5" {...stroke} />
+      <circle cx="18" cy="17" r="2.5" {...stroke} />
+      <path d="M8.3 11.2l5.2-3.2M8.3 12.8l5.2 3.2" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconBolt({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M13 3L6 13h5l-1 8 7-10h-5l1-8z" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconPhone({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <rect x="7" y="3.5" width="10" height="17" rx="2.5" {...stroke} />
+      <path d="M11 17.5h2" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconShield({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M12 3.5l7 3v5.2c0 4.2-2.8 7.2-7 8.8-4.2-1.6-7-4.6-7-8.8V6.5l7-3z" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconGlobe({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <circle cx="12" cy="12" r="8" {...stroke} />
+      <path d="M4 12h16M12 4c2.4 2.6 2.4 13.4 0 16M12 4c-2.4 2.6-2.4 13.4 0 16" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconInfo({ size = 16 }) {
+  return (
+    <Svg size={size}>
+      <circle cx="12" cy="12" r="8" {...stroke} />
+      <path d="M12 10.5V16M12 7.5h.01" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconArrow({ size = 18 }) {
+  return (
+    <Svg size={size}>
+      <path d="M5 12h12M13 7l5 5-5 5" {...stroke} />
+    </Svg>
   )
 }

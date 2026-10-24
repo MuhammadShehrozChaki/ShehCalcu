@@ -11,7 +11,7 @@ export function ThemeToggle() {
   const [theme, setTheme] = useState(currentTheme)
 
   useEffect(() => {
-    const color = theme === 'dark' ? '#0c1020' : '#f4f6fb'
+    const color = theme === 'dark' ? '#0c1020' : '#f7f5ff'
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', color)
   }, [theme])
 

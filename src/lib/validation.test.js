@@ -25,9 +25,15 @@ describe('validateCompanies', () => {
     expect(hasErrors(errors)).toBe(false)
   })
 
-  it('requires a company name', () => {
+  it('allows an empty company name', () => {
     const errors = validateCompanies([company({ company: '   ' })], today)
-    expect(errors[0].company).toBe('Please enter the company or employer name.')
+    expect(errors[0].company).toBeUndefined()
+    expect(hasErrors(errors)).toBe(false)
+  })
+
+  it('rejects an overly long company name', () => {
+    const errors = validateCompanies([company({ company: 'A'.repeat(101) })], today)
+    expect(errors[0].company).toBe('Please use 100 characters or fewer for the company name.')
   })
 
   it('requires a joining date', () => {

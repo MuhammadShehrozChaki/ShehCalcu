@@ -44,3 +44,29 @@ export function buildResultText(result) {
   lines.push('Calculated in the browser with ExpCalc. Employment details were not stored.')
   return lines.join('\n')
 }
+
+export function formatDurationLower(parts) {
+  return [
+    unit(parts.years, 'year', 'years'),
+    unit(parts.months, 'month', 'months'),
+    unit(parts.days, 'day', 'days'),
+  ].join(', ')
+}
+
+export async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text)
+    return true
+  } catch {
+    const area = document.createElement('textarea')
+    area.value = text
+    area.setAttribute('readonly', '')
+    area.style.position = 'fixed'
+    area.style.left = '-999px'
+    document.body.appendChild(area)
+    area.select()
+    document.execCommand('copy')
+    document.body.removeChild(area)
+    return true
+  }
+}

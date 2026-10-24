@@ -50,7 +50,7 @@ describe('public SEO files', () => {
     const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
     expect(robots).toContain(`${site.url}/sitemap.xml`)
     expect(sitemap).toContain(`${site.url}/`)
-    expect(site.title).toContain('Work Experience Calculator')
+    expect(site.title).toMatch(/Work Experience|Career Calculators/i)
     expect(site.description.length).toBeGreaterThan(40)
   })
 })

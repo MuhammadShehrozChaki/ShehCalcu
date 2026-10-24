@@ -5,8 +5,8 @@ import { ThemeToggle } from './ThemeToggle.jsx'
 
 const links = [
   { href: '#top', label: 'Home', current: true },
-  { href: '#calculator', label: 'Tools' },
   { href: '#about', label: 'About' },
+  { href: '#faq', label: 'FAQ' },
 ]
 
 export function Header() {
@@ -42,7 +42,10 @@ export function Header() {
           <span className="brand-mark">
             <LogoMark />
           </span>
-          <span className="brand-name">{site.name}</span>
+          <span className="brand-text">
+            <span className="brand-name">{site.name}</span>
+            <span className="brand-tagline">{site.tagline}</span>
+          </span>
         </a>
 
         <nav

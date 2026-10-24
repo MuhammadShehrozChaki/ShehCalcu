@@ -1,9 +1,9 @@
 export const site = {
   name: 'ExpCalc',
-  tagline: 'Simple tools for a better tomorrow.',
+  tagline: 'Free career & work calculators.',
   url: 'https://expcalc.example.com',
-  title: 'Work Experience Calculator – Calculate Total Experience',
+  title: 'Career Calculators – Work Experience, Anniversary, Salary & More | ExpCalc',
   description:
-    'Calculate your total work experience in years, months, and days. Add multiple jobs and instantly calculate your professional experience.',
+    'Free career calculators for work experience, work anniversaries, salary increments, notice periods, and career gaps. Instant results in your browser—no sign-up required.',
   locale: 'en',
 }

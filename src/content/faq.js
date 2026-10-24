@@ -1,42 +1,47 @@
 export const faqItems = [
   {
-    question: 'What is a work experience calculator?',
+    question: 'What career calculators does ExpCalc offer?',
     answer:
-      'A work experience calculator measures how long you have worked from your joining and leaving dates. ExpCalc turns one or more jobs into a total in years, months, and days.',
+      'ExpCalc includes five free tools: a work experience calculator, work anniversary calculator, salary increment calculator, notice period calculator, and career gap calculator. All run in your browser with no account required.',
   },
   {
     question: 'How do I calculate my total work experience?',
     answer:
-      'Enter each employer, your date of joining, and your last working date. If you are still in a job, select Present. Then choose Calculate Experience. The total appears immediately on the page.',
-  },
-  {
-    question: 'Can I add multiple companies?',
-    answer:
-      'Yes. Use Add Another Company for every employer you want to include. You can remove a row when you no longer need it. The form always keeps at least one company.',
-  },
-  {
-    question: 'Can I calculate experience for my current job?',
-    answer:
-      'Yes. Select Present and you can leave the last working date blank. The calculator uses today’s date for that job and labels it as current.',
+      'Open the Work Experience Calculator, enter each employer with joining and last working dates, and choose Calculate Experience. If you still work somewhere, select Present. The total appears in years, months, and days.',
   },
   {
     question: 'Does overlapping employment count twice?',
     answer:
-      'No. If two jobs cover the same dates, those shared days are counted once in the total. The breakdown still shows the full length of each job.',
+      'No. Shared days across overlapping jobs are counted once in the total. The breakdown still shows the full length of each job so you can review the detail.',
   },
   {
-    question: 'Can I calculate experience in years, months, and days?',
+    question: 'How does the work anniversary calculator work?',
     answer:
-      'Yes. The main result is shown in years, months, and days. You also get an approximate total in decimal years and months, plus the exact number of days.',
+      'Enter your joining date and optionally a custom calculation date. The tool shows completed service time, the next work anniversary date, and days remaining. Leap-day joiners use 28 February in non-leap years.',
   },
   {
-    question: 'Is my employment data stored?',
+    question: 'How is salary increment calculated?',
     answer:
-      'No. Your employment information is processed in your browser and is not stored by this calculator. There is no account, and the dates are not sent to a server.',
+      'Choose Amount or Percentage. With Amount, new salary = current + increment (e.g. 80,000 + 8,000 = 88,000). With Percentage, new salary = current × (1 + percent ÷ 100) (e.g. 80,000 + 20% = 96,000). Currency labels are for formatting only—values are not converted between currencies.',
   },
   {
-    question: 'Is this calculator free?',
+    question: 'How does the notice period calculator count days?',
     answer:
-      'Yes. ExpCalc is free to use. You do not need to create an account or install an app.',
+      'The resignation date is day 0. The last working day is the date after the full notice period has elapsed in calendar days. Public holidays, contracts, and employer policy can change the real last day. This is not legal advice.',
+  },
+  {
+    question: 'What counts as a career gap?',
+    answer:
+      'A career gap is the time after one job ends and before the next starts. Jobs that touch (next starts the day after the previous ends) have no gap. Overlapping dates are flagged instead of showing a negative gap.',
+  },
+  {
+    question: 'Is my employment or salary data stored?',
+    answer:
+      'No. Inputs are processed in your browser and are not stored by ExpCalc. There is no account, and calculator values are not sent to a server.',
+  },
+  {
+    question: 'Is ExpCalc free to use?',
+    answer:
+      'Yes. All calculators are free. You do not need to create an account or install an app.',
   },
 ]
