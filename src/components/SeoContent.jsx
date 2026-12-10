@@ -62,6 +62,56 @@ export function SeoContent() {
             <a href="#tool-gap">Open the career gap calculator</a>
           </p>
 
+          <h3>Experience in decimal years</h3>
+          <p>
+            Job forms and CVs often ask for experience as one number. Months count as twelfths of a year,
+            so 3 years 6 months is 3.50 years and 4.75 years is 4 years 9 months.
+          </p>
+          <p>
+            <a href="#tool-decimal">Open the decimal experience converter</a>
+          </p>
+
+          <h3>Age calculator for jobs</h3>
+          <p>
+            Job adverts set an age limit on a fixed date, usually the closing date for applications. Enter
+            your date of birth and that date to see your exact age in years, months, and days. With a
+            minimum and maximum age, the tool shows whether you are within the limit and by how much you
+            are over or short. A maximum of 30 means not older than exactly 30 years on that date.
+          </p>
+          <p>
+            <a href="#tool-age">Open the age calculator</a>
+          </p>
+
+          <h3>Working days calculator</h3>
+          <p>
+            Both the start and end date count. Choose a Saturday and Sunday weekend, a Friday and Saturday
+            weekend, or a single weekend day, then subtract any holidays that fall on working days.
+            Example: Monday 7 Dec to Sunday 13 Dec 2026 is 7 days, of which 5 are working days.
+          </p>
+          <p>
+            <a href="#tool-workdays">Open the working days calculator</a>
+          </p>
+
+          <h3>Salary converter</h3>
+          <p>
+            Enter pay for one period and see it as hourly, daily, weekly, monthly, and annual. A year is 52
+            weeks and 12 months, and hourly pay uses your own hours per week. Example: 6,000 a month at 40
+            hours a week is 72,000 a year, about 34.62 an hour.
+          </p>
+          <p>
+            <a href="#tool-salary-convert">Open the salary converter</a>
+          </p>
+
+          <h3>CGPA to percentage</h3>
+          <p>
+            Universities publish their own conversion rules, so check your transcript first. Without one,
+            the plain ratio is CGPA divided by the scale, times 100: 3.2 out of 4 is 80%. CBSE results on a
+            10-point scale use CGPA × 9.5, so 8.6 is 81.7%.
+          </p>
+          <p>
+            <a href="#tool-cgpa">Open the CGPA to percentage converter</a>
+          </p>
+
           <h3 id="privacy">Privacy</h3>
           <p>
             Calculator inputs are processed in your browser and are not stored by ExpCalc. Theme preference

@@ -700,6 +700,16 @@ h1 {
   gap: 12px;
 }
 
+.field-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.field-hint-tight {
+  margin-top: 6px;
+}
+
 .segmented-field {
   margin: 0;
   padding: 0;
@@ -790,6 +800,13 @@ h1 {
   color: var(--primary);
 }
 
+/* The brand purple is 2.6:1 on the dark result panel; the light tint is 10:1. */
+:root[data-theme='dark'] .result-figure,
+:root[data-theme='dark'] .result-figure-sm,
+:root[data-theme='dark'] .breakdown-table tfoot td {
+  color: var(--link);
+}
+
 .metric-grid {
   list-style: none;
   margin: 14px 0 0;
@@ -865,6 +882,17 @@ h1 {
 
 .section-heading-center p {
   max-width: 52ch;
+}
+
+.tool-group + .tool-group {
+  margin-top: 22px;
+}
+
+.tool-group-title {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text-soft);
 }
 
 .tool-grid {
@@ -1514,22 +1542,9 @@ h1 {
     align-items: start;
   }
 
+  /* auto-fill keeps every card the same width in both groups. */
   .tool-grid {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-  }
-
-  .tool-grid > li:nth-child(1),
-  .tool-grid > li:nth-child(2),
-  .tool-grid > li:nth-child(3) {
-    grid-column: span 2;
-  }
-
-  .tool-grid > li:nth-child(4) {
-    grid-column: 2 / span 2;
-  }
-
-  .tool-grid > li:nth-child(5) {
-    grid-column: 4 / span 2;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   }
 }
 

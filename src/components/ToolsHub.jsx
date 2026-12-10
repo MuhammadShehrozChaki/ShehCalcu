@@ -1,11 +1,16 @@
 import { useEffect, useState } from 'react'
 import { TOOL_IDS, getTool } from '../content/tools.js'
+import { AgeCalculator } from './AgeCalculator.jsx'
 import { AnniversaryCalculator } from './AnniversaryCalculator.jsx'
 import { CalculatorPicker } from './CalculatorPicker.jsx'
+import { CgpaCalculator } from './CgpaCalculator.jsx'
+import { DecimalExperienceCalculator } from './DecimalExperienceCalculator.jsx'
 import { ExperienceCalculator } from './ExperienceCalculator.jsx'
 import { GapCalculator } from './GapCalculator.jsx'
 import { NoticeCalculator } from './NoticeCalculator.jsx'
 import { SalaryCalculator } from './SalaryCalculator.jsx'
+import { SalaryConverter } from './SalaryConverter.jsx'
+import { WorkingDaysCalculator } from './WorkingDaysCalculator.jsx'
 
 function toolIdFromHash(hash) {
   const value = hash.replace(/^#/, '')
@@ -59,6 +64,11 @@ export function ToolsHub() {
       <SalaryCalculator active={selectedId === TOOL_IDS.salary} />
       <NoticeCalculator active={selectedId === TOOL_IDS.notice} />
       <GapCalculator active={selectedId === TOOL_IDS.gap} />
+      <DecimalExperienceCalculator active={selectedId === TOOL_IDS.decimal} />
+      <AgeCalculator active={selectedId === TOOL_IDS.age} />
+      <WorkingDaysCalculator active={selectedId === TOOL_IDS.workdays} />
+      <SalaryConverter active={selectedId === TOOL_IDS.salaryConvert} />
+      <CgpaCalculator active={selectedId === TOOL_IDS.cgpa} />
     </>
   )
 }

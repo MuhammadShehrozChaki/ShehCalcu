@@ -2,7 +2,7 @@ export const faqItems = [
   {
     question: 'What career calculators does ExpCalc offer?',
     answer:
-      'ExpCalc includes five free tools: a work experience calculator, work anniversary calculator, salary increment calculator, notice period calculator, and career gap calculator. All run in your browser with no account required.',
+      'ExpCalc includes ten free tools: work experience, experience in decimal years, work anniversary, age for jobs, working days, notice period, career gap, salary increment, salary converter, and CGPA to percentage. All run in your browser with no account required.',
   },
   {
     question: 'How do I calculate my total work experience?',
@@ -33,6 +33,21 @@ export const faqItems = [
     question: 'What counts as a career gap?',
     answer:
       'A career gap is the time after one job ends and before the next starts. Jobs that touch (next starts the day after the previous ends) have no gap. Overlapping dates are flagged instead of showing a negative gap.',
+  },
+  {
+    question: 'How do I check if I am within the age limit for a job?',
+    answer:
+      'Open the Age Calculator for Jobs, enter your date of birth, choose Another Date and enter the closing date from the advert. Add the minimum and maximum age. A maximum of 30 means not older than exactly 30 years on that date. Adverts often allow age relaxation, which you add yourself.',
+  },
+  {
+    question: 'How do I write 3 years 6 months of experience as a decimal?',
+    answer:
+      'Months are twelfths of a year, so 3 years 6 months is 3.5 years and 2 years 9 months is 2.75 years. The Experience in Decimal Years tool converts both ways.',
+  },
+  {
+    question: 'How is CGPA converted to a percentage?',
+    answer:
+      'There is no single official formula. The tool uses CGPA divided by the scale, times 100 (3.2 out of 4 is 80%). For CBSE results on a 10-point scale it can use CGPA × 9.5. If your university prints its own formula, use that one on official forms.',
   },
   {
     question: 'Is my employment or salary data stored?',
