@@ -1,3 +1,4 @@
+import { toolPath } from '../content/seo.js'
 import { TOOL_GROUPS, tools } from '../content/tools.js'
 import {
   IconAge,
@@ -73,7 +74,7 @@ export function CalculatorPicker({ selectedId, onSelect }) {
                 return (
                   <li key={tool.id}>
                     <a
-                      href={`#${tool.hash}`}
+                      href={toolPath(tool.id)}
                       className={selected ? 'picker-link is-selected' : 'picker-link'}
                       aria-current={selected ? 'true' : undefined}
                       onClick={(event) => {
