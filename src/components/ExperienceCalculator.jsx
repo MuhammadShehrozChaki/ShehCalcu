@@ -3,7 +3,7 @@ import { calculateExperience, parseISODate, toISODate, todayDate } from '../lib/
 import { formatDuration } from '../lib/format.js'
 import { hasErrors, validateCompanies } from '../lib/validation.js'
 import { getTool, TOOL_IDS } from '../content/tools.js'
-import { IconArrow, IconCalculator, IconClipboard, IconPlus, IconRefresh } from './Icons.jsx'
+import { IconCalculator, IconClipboard, IconPlus, IconRefresh } from './Icons.jsx'
 import { CompanyEntry } from './CompanyEntry.jsx'
 import { ResultSection } from './ResultSection.jsx'
 import { ToolShell } from './ToolShell.jsx'
@@ -141,7 +141,6 @@ export function ExperienceCalculator({ active = true }) {
           <button type="submit" className="btn btn-primary btn-gradient">
             <IconCalculator />
             Calculate Experience
-            <IconArrow size={16} />
           </button>
         </div>
 

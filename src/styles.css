@@ -187,13 +187,11 @@ a:hover {
   width: min(760px, calc(100% - 32px));
 }
 
-#calculator,
 #tools,
 #active-tool,
 #result,
-#how-it-works,
-#features,
 #about,
+#privacy,
 #faq {
   scroll-margin-top: 84px;
 }
@@ -338,22 +336,6 @@ a:hover {
   gap: 4px;
 }
 
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin: 0 0 6px;
-  padding: 4px 10px 4px 6px;
-  border-radius: 999px;
-  background: var(--bg-elevated);
-  border: 1px solid var(--line);
-  color: var(--primary);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0;
-  box-shadow: 0 4px 16px rgba(36, 48, 110, 0.04);
-}
-
 h1 {
   margin: 0;
   font-size: clamp(1.55rem, 4vw, 2.15rem);
@@ -388,10 +370,6 @@ h1 {
   justify-self: center;
   max-width: 300px;
   width: 100%;
-}
-
-.hero-caption {
-  display: none;
 }
 
 .benefit-list {
@@ -450,33 +428,20 @@ h1 {
   padding-top: 14px;
 }
 
-.calc-card,
 .breakdown-card,
-.faq-card,
-.step-card,
-.feature-card {
+.faq-card {
   background: var(--bg-elevated);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
 
-.calc-card {
-  padding: 18px 16px 16px;
-}
-
-.card-heading,
 .section-heading {
   display: flex;
   gap: 12px;
   align-items: flex-start;
 }
 
-.card-heading {
-  margin-bottom: 16px;
-}
-
-.card-heading h2,
 .section-heading h2,
 .seo-section h2 {
   margin: 0;
@@ -484,7 +449,6 @@ h1 {
   letter-spacing: -0.03em;
 }
 
-.card-heading p,
 .section-heading p {
   margin: 4px 0 0;
   color: var(--text-soft);
@@ -505,11 +469,6 @@ h1 {
 :root[data-theme='dark'] .card-icon,
 :root[data-theme='dark'] .heading-icon {
   background: #2a2758;
-}
-
-.heading-icon-green {
-  background: var(--success-soft);
-  color: var(--success);
 }
 
 .section-heading {
@@ -623,13 +582,6 @@ h1 {
   font-weight: 600;
 }
 
-.field-help {
-  margin: 6px 0 0;
-  color: var(--success);
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
 .field-present {
   display: flex;
   flex-direction: column;
@@ -647,10 +599,12 @@ h1 {
   user-select: none;
 }
 
-.present-toggle {
+/* Beats `.field label { display: block }` so the box and its text stay on one line. */
+.field .present-toggle {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  margin-bottom: 0;
   min-height: 48px;
   cursor: pointer;
   font-size: 0.86rem;
@@ -697,6 +651,7 @@ h1 {
   border: 1px solid transparent;
   font-weight: 700;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .btn-primary {
@@ -769,10 +724,6 @@ h1 {
   border: 1px solid var(--line);
 }
 
-.segmented-3 {
-  grid-template-columns: 1fr 1fr 1fr;
-}
-
 .result-lead {
   margin: 8px 0 0;
   color: var(--text-soft);
@@ -837,12 +788,6 @@ h1 {
   margin: 0;
   font-size: clamp(1.35rem, 3.8vw, 1.9rem);
   color: var(--primary);
-}
-
-.result-sub {
-  font-size: 0.7em;
-  color: var(--text-soft);
-  font-weight: 700;
 }
 
 .metric-grid {
@@ -934,10 +879,7 @@ h1 {
   width: 100%;
   min-height: 100%;
   display: grid;
-  grid-template-columns: auto 1fr auto;
-  grid-template-areas:
-    'badge badge badge'
-    'icon body go';
+  grid-template-columns: auto 1fr;
   gap: 10px 12px;
   align-items: start;
   text-align: left;
@@ -960,42 +902,7 @@ h1 {
   box-shadow: 0 0 0 3px rgba(83, 70, 240, 0.18), var(--shadow);
 }
 
-.tool-badge {
-  grid-area: badge;
-  justify-self: start;
-  display: inline-flex;
-  align-items: center;
-  min-height: 24px;
-  padding: 0 10px;
-  border-radius: 999px;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-}
-
-.tool-badge-popular {
-  background: #dbeafe;
-  color: #1d4ed8;
-}
-
-.tool-badge-new {
-  background: #ede9fe;
-  color: #5b21b6;
-}
-
-:root[data-theme='dark'] .tool-badge-popular {
-  background: #1e3a5f;
-  color: #93c5fd;
-}
-
-:root[data-theme='dark'] .tool-badge-new {
-  background: #2a2758;
-  color: #c4b5fd;
-}
-
 .tool-card-icon {
-  grid-area: icon;
   width: 44px;
   height: 44px;
   border-radius: 14px;
@@ -1010,7 +917,6 @@ h1 {
 }
 
 .tool-card-body {
-  grid-area: body;
   display: grid;
   gap: 4px;
   min-width: 0;
@@ -1026,18 +932,6 @@ h1 {
   color: var(--text-soft);
   font-size: 0.9rem;
   line-height: 1.4;
-}
-
-.tool-card-go {
-  grid-area: go;
-  align-self: end;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  display: inline-grid;
-  place-items: center;
-  background: var(--primary);
-  color: #fff;
 }
 
 .active-tool-card {
@@ -1088,49 +982,6 @@ h1 {
 
 .tool-main {
   min-width: 0;
-}
-
-.benefits-bar {
-  list-style: none;
-  margin: 0;
-  padding: 18px 16px;
-  display: grid;
-  gap: 16px;
-  border-radius: var(--radius);
-  background: var(--bg-elevated);
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow);
-}
-
-.benefits-bar li {
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
-}
-
-.benefits-bar strong {
-  display: block;
-  font-size: 0.98rem;
-}
-
-.benefits-bar span span {
-  color: var(--text-soft);
-  font-size: 0.9rem;
-}
-
-.benefits-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 14px;
-  display: inline-grid;
-  place-items: center;
-  background: var(--lavender);
-  color: var(--primary);
-  flex: none;
-}
-
-:root[data-theme='dark'] .benefits-icon {
-  background: #2a2758;
 }
 
 .faq-intro {
@@ -1312,6 +1163,12 @@ h1 {
 
 .table-wrap {
   min-width: 0;
+  overflow-x: auto;
+}
+
+/* Company names can be up to 100 characters with no spaces. */
+.breakdown-table td {
+  overflow-wrap: anywhere;
 }
 
 .breakdown-table {
@@ -1359,84 +1216,6 @@ h1 {
   margin: 12px 0 0;
   color: var(--text-soft);
   font-size: 0.92rem;
-}
-
-.steps {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 12px;
-}
-
-.step-card {
-  padding: 16px;
-  box-shadow: none;
-  height: 100%;
-}
-
-.step-number {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  display: inline-grid;
-  place-items: center;
-  background: #eceeff;
-  color: var(--primary);
-  font-weight: 800;
-  margin-bottom: 10px;
-}
-
-:root[data-theme='dark'] .step-number {
-  background: #2a2758;
-}
-
-.step-card h3 {
-  margin: 0 0 6px;
-  font-size: 1.05rem;
-}
-
-.step-card p {
-  margin: 0;
-  color: var(--text-soft);
-}
-
-.step-arrow {
-  display: none;
-}
-
-.feature-card {
-  padding: 20px 16px;
-  background: var(--feature-bg);
-  border-color: var(--feature-line);
-  box-shadow: none;
-}
-
-.feature-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 12px;
-}
-
-.feature-list li {
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
-  font-weight: 600;
-}
-
-.feature-check {
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  display: inline-grid;
-  place-items: center;
-  background: var(--success-soft);
-  color: var(--success);
-  flex: none;
-  margin-top: 1px;
 }
 
 .seo-section h2 {
@@ -1510,11 +1289,6 @@ h1 {
   padding: 28px 0;
 }
 
-.footer-bar {
-  display: grid;
-  gap: 16px;
-}
-
 .site-footer .brand {
   color: #fff;
 }
@@ -1573,11 +1347,6 @@ h1 {
     grid-template-columns: 1fr 1fr !important;
   }
 
-  .feature-list {
-    grid-template-columns: 1fr 1fr;
-    gap: 14px 22px;
-  }
-
   .field-grid-2,
   .metric-grid {
     grid-template-columns: 1fr 1fr;
@@ -1585,12 +1354,6 @@ h1 {
 
   .tool-grid {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .benefits-bar {
-    grid-template-columns: 1fr 1fr;
-    gap: 18px 20px;
-    padding: 22px 20px;
   }
 }
 
@@ -1712,15 +1475,10 @@ h1 {
     padding: 34px 0;
   }
 
-  .calc-card,
   .breakdown-card,
   .faq-card,
   .active-tool-card {
     padding: 26px 24px 22px;
-  }
-
-  .feature-card {
-    padding: 26px 24px;
   }
 
   .footer-grid {
@@ -1743,19 +1501,6 @@ h1 {
 
   .hero-art {
     display: block;
-  }
-
-  .hero-caption {
-    display: block;
-    position: absolute;
-    left: 6%;
-    bottom: 4%;
-    margin: 0;
-    max-width: 14ch;
-    font-size: 0.72rem;
-    font-weight: 700;
-    color: var(--primary);
-    transform: rotate(-6deg);
   }
 
   .result-grid {
@@ -1785,34 +1530,6 @@ h1 {
 
   .tool-grid > li:nth-child(5) {
     grid-column: 4 / span 2;
-  }
-
-  .benefits-bar {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 12px 18px;
-  }
-
-  .steps {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 22px;
-  }
-
-  .step-item {
-    position: relative;
-    min-width: 0;
-  }
-
-  .step-arrow {
-    display: grid;
-    place-items: center;
-    position: absolute;
-    right: -20px;
-    top: 42px;
-    width: 22px;
-    height: 22px;
-    color: var(--text-faint);
-    background: var(--bg);
-    z-index: 1;
   }
 }
 
@@ -1867,9 +1584,7 @@ h1 {
 
 @media (forced-colors: active) {
   .btn-primary,
-  .icon-button,
-  .step-card,
-  .calc-card {
+  .icon-button {
     border: 1px solid ButtonText;
   }
 }

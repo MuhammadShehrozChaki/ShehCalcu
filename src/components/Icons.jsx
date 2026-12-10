@@ -126,38 +126,9 @@ export function IconClipboard({ size = 20 }) {
   )
 }
 
-export function IconChevron({ size = 18 }) {
-  return (
-    <Svg size={size}>
-      <path d="M9 5l6 7-6 7" {...stroke} />
-    </Svg>
-  )
-}
 
-export function IconSpark({ size = 16 }) {
-  return (
-    <Svg size={size}>
-      <path d="M12 2.5l1.4 6.1L19.5 10l-6.1 1.4L12 17.5l-1.4-6.1L4.5 10l6.1-1.4L12 2.5z" {...stroke} />
-    </Svg>
-  )
-}
 
-export function IconGear({ size = 22 }) {
-  return (
-    <Svg size={size}>
-      <circle cx="12" cy="12" r="3" {...stroke} />
-      <path d="M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2M5.8 5.8l1.4 1.4M16.8 16.8l1.4 1.4M18.2 5.8l-1.4 1.4M7.2 16.8l-1.4 1.4" {...stroke} />
-    </Svg>
-  )
-}
 
-export function IconStar({ size = 20 }) {
-  return (
-    <Svg size={size}>
-      <path d="M12 3.5l2.2 4.6 5 .7-3.6 3.5.9 5.1L12 15.8 7.5 17.4l.9-5.1L4.8 8.8l5-.7L12 3.5z" {...stroke} />
-    </Svg>
-  )
-}
 
 export function IconHelp({ size = 20 }) {
   return (
@@ -235,39 +206,9 @@ export function IconGap({ size = 22 }) {
   )
 }
 
-export function IconBolt({ size = 22 }) {
-  return (
-    <Svg size={size}>
-      <path d="M13 3L6 13h5l-1 8 7-10h-5l1-8z" {...stroke} />
-    </Svg>
-  )
-}
 
-export function IconPhone({ size = 22 }) {
-  return (
-    <Svg size={size}>
-      <rect x="7" y="3.5" width="10" height="17" rx="2.5" {...stroke} />
-      <path d="M11 17.5h2" {...stroke} />
-    </Svg>
-  )
-}
 
-export function IconShield({ size = 22 }) {
-  return (
-    <Svg size={size}>
-      <path d="M12 3.5l7 3v5.2c0 4.2-2.8 7.2-7 8.8-4.2-1.6-7-4.6-7-8.8V6.5l7-3z" {...stroke} />
-    </Svg>
-  )
-}
 
-export function IconGlobe({ size = 22 }) {
-  return (
-    <Svg size={size}>
-      <circle cx="12" cy="12" r="8" {...stroke} />
-      <path d="M4 12h16M12 4c2.4 2.6 2.4 13.4 0 16M12 4c-2.4 2.6-2.4 13.4 0 16" {...stroke} />
-    </Svg>
-  )
-}
 
 export function IconInfo({ size = 16 }) {
   return (
@@ -278,10 +219,3 @@ export function IconInfo({ size = 16 }) {
   )
 }
 
-export function IconArrow({ size = 18 }) {
-  return (
-    <Svg size={size}>
-      <path d="M5 12h12M13 7l5 5-5 5" {...stroke} />
-    </Svg>
-  )
-}

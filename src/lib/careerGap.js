@@ -38,7 +38,7 @@ export function gapBetweenJobs(previousEnd, nextStart) {
       months: 0,
       days: 0,
       totalDays: 0,
-      message: 'No gap — the next job starts the day after the previous job ends.',
+      message: 'No gap: the next job starts the day after the previous job ends.',
     }
   }
 
@@ -78,7 +78,10 @@ export function calculateCareerGaps(transitions) {
   )
 
   // Normalize month overflow from summing separate Y/M/D periods.
+  // Separate gaps have no shared calendar, so leftover days carry over as 30-day months.
   let { years, months, days, totalDays } = totalFromSum
+  months += Math.floor(days / 30)
+  days %= 30
   years += Math.floor(months / 12)
   months %= 12
 

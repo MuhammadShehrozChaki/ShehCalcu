@@ -3,7 +3,7 @@ import { calculateAnniversary, validateAnniversaryInputs } from '../lib/annivers
 import { toISODate, todayDate } from '../lib/experience.js'
 import { formatDurationLower, formatLongDate } from '../lib/format.js'
 import { getTool, TOOL_IDS } from '../content/tools.js'
-import { IconAnniversary, IconArrow, IconInfo, IconRefresh } from './Icons.jsx'
+import { IconAnniversary, IconInfo, IconRefresh } from './Icons.jsx'
 import { CopyButton } from './CopyButton.jsx'
 import { ToolShell } from './ToolShell.jsx'
 
@@ -151,7 +151,6 @@ export function AnniversaryCalculator({ active = true }) {
           </button>
           <button type="submit" className="btn btn-primary btn-gradient">
             Calculate Anniversary
-            <IconArrow size={16} />
           </button>
         </div>
       </form>

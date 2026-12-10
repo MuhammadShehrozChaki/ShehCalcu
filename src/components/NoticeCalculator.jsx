@@ -3,7 +3,7 @@ import { toISODate, todayDate } from '../lib/experience.js'
 import { formatLongDate } from '../lib/format.js'
 import { calculateNoticePeriod, validateNoticeInputs } from '../lib/notice.js'
 import { getTool, TOOL_IDS } from '../content/tools.js'
-import { IconArrow, IconInfo, IconNotice, IconRefresh } from './Icons.jsx'
+import { IconInfo, IconNotice, IconRefresh } from './Icons.jsx'
 import { CopyButton } from './CopyButton.jsx'
 import { ToolShell } from './ToolShell.jsx'
 
@@ -120,7 +120,6 @@ export function NoticeCalculator({ active = true }) {
           </button>
           <button type="submit" className="btn btn-primary btn-gradient">
             Calculate Last Day
-            <IconArrow size={16} />
           </button>
         </div>
       </form>

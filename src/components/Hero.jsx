@@ -1,26 +1,22 @@
-import { IconCheck, IconSpark } from './Icons.jsx'
+import { IconCheck } from './Icons.jsx'
 import { HeroArt } from './HeroArt.jsx'
 
-const benefits = ['No sign-up required', '100% Free', 'Instant results']
+const benefits = ['No sign-up', 'Free', 'Runs in your browser']
 
 export function Hero() {
   return (
     <section className="hero" aria-labelledby="page-title">
       <div className="container hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">
-            <IconSpark size={15} />
-            5 Free Tools
-          </p>
           <h1 id="page-title">Your Career, Calculated.</h1>
           <p className="lede">
-            Free career and employment calculators for work experience, anniversaries, salary
-            increments, notice periods, and career gaps—accurate results in seconds.
+            Five calculators for work experience, work anniversaries, salary increments, notice
+            periods and career gaps. Enter your dates and see the result straight away.
           </p>
           <ul className="benefit-list">
             {benefits.map((benefit) => (
               <li key={benefit}>
-                <span className="benefit-icon">
+                <span className="benefit-icon" aria-hidden="true">
                   <IconCheck size={14} />
                 </span>
                 {benefit}
@@ -35,9 +31,6 @@ export function Hero() {
         </div>
         <div className="hero-visual">
           <HeroArt />
-          <p className="hero-caption" aria-hidden="true">
-            Better tools for your career journey.
-          </p>
         </div>
       </div>
     </section>

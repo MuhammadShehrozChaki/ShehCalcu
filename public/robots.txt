@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://expcalc.example.com/sitemap.xml
+Sitemap: https://sheh-calcu.vercel.app/sitemap.xml
