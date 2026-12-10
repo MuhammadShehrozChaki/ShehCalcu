@@ -1,4 +1,5 @@
 import { site } from '../content/site.js'
+import { toolPath } from '../content/seo.js'
 import { tools } from '../content/tools.js'
 import { LogoMark } from './Icons.jsx'
 
@@ -9,7 +10,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <a className="brand" href="#top">
+          <a className="brand" href="/">
             <span className="brand-mark">
               <LogoMark size={30} />
             </span>
@@ -30,7 +31,7 @@ export function Footer() {
           <ul>
             {tools.map((tool) => (
               <li key={tool.id}>
-                <a href={`#${tool.hash}`}>{tool.shortTitle}</a>
+                <a href={toolPath(tool.id)}>{tool.shortTitle}</a>
               </li>
             ))}
           </ul>

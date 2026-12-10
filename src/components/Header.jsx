@@ -38,7 +38,7 @@ export function Header() {
   return (
     <header className="site-header" id="top">
       <div className="container header-bar">
-        <a className="brand" href="#top" onClick={closeMenu}>
+        <a className="brand" href="/" onClick={closeMenu}>
           <span className="brand-mark">
             <LogoMark />
           </span>

@@ -1,5 +1,4 @@
-import { useEffect, useState } from 'react'
-import { TOOL_IDS, getTool } from '../content/tools.js'
+import { TOOL_IDS } from '../content/tools.js'
 import { AgeCalculator } from './AgeCalculator.jsx'
 import { AnniversaryCalculator } from './AnniversaryCalculator.jsx'
 import { CalculatorPicker } from './CalculatorPicker.jsx'
@@ -16,49 +15,18 @@ import { SalaryConverter } from './SalaryConverter.jsx'
 import { TimeCalculator } from './TimeCalculator.jsx'
 import { WorkingDaysCalculator } from './WorkingDaysCalculator.jsx'
 
-function toolIdFromHash(hash) {
-  const value = hash.replace(/^#/, '')
-  if (!value.startsWith('tool-')) return null
-  const id = value.slice(5)
-  return getTool(id).id === id ? id : null
-}
-
-function scrollToActiveTool({ onlyIfHidden = false } = {}) {
+function scrollToActiveTool() {
   const panel = document.getElementById('active-tool')
-  if (!panel) return
-  // The picker sits beside the panel, so a click there only scrolls when the
-  // panel's top has been scrolled out of view.
-  if (onlyIfHidden && panel.getBoundingClientRect().top >= 0) return
+  // The picker sits beside the panel, so only scroll when its top is out of view.
+  if (!panel || panel.getBoundingClientRect().top >= 0) return
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   panel.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' })
 }
 
-export function ToolsHub() {
-  const [selectedId, setSelectedId] = useState(() => {
-    if (typeof window === 'undefined') return TOOL_IDS.experience
-    return toolIdFromHash(window.location.hash) || TOOL_IDS.experience
-  })
-
-  useEffect(() => {
-    function syncFromHash() {
-      const fromHash = toolIdFromHash(window.location.hash)
-      if (fromHash) setSelectedId(fromHash)
-    }
-    window.addEventListener('hashchange', syncFromHash)
-    return () => window.removeEventListener('hashchange', syncFromHash)
-  }, [])
-
-  useEffect(() => {
-    if (!toolIdFromHash(window.location.hash)) return undefined
-    const frame = window.requestAnimationFrame(() => scrollToActiveTool())
-    return () => window.cancelAnimationFrame(frame)
-  }, [selectedId])
-
+export function ToolsHub({ selectedId, onSelect }) {
   function selectTool(id) {
-    setSelectedId(id)
-    const tool = getTool(id)
-    window.history.replaceState(null, '', `#${tool.hash}`)
-    window.requestAnimationFrame(() => scrollToActiveTool({ onlyIfHidden: true }))
+    onSelect(id)
+    window.requestAnimationFrame(scrollToActiveTool)
   }
 
   return (

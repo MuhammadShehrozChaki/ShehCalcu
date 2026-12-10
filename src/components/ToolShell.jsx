@@ -1,4 +1,9 @@
+import { useContext } from 'react'
+import { PageToolContext } from '../lib/useToolRoute.js'
+
 export function ToolShell({ tool, icon, children, active = true }) {
+  const pageToolId = useContext(PageToolContext)
+  const Heading = active && pageToolId === tool.id ? 'h1' : 'h2'
   return (
     <section
       className="tool-panel"
@@ -13,7 +18,7 @@ export function ToolShell({ tool, icon, children, active = true }) {
           {icon}
         </span>
         <div>
-          <h2 id={active ? 'active-tool-title' : undefined}>{tool.title}</h2>
+          <Heading id={active ? 'active-tool-title' : undefined}>{tool.title}</Heading>
           <p>{tool.description}</p>
         </div>
       </header>

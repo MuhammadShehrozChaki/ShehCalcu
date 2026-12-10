@@ -2,6 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sheh-calcu.vercel.app/</loc>
-    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/work-experience-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/work-anniversary-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/salary-increment-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/notice-period-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/career-gap-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/experience-in-decimal-years/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/age-calculator-for-jobs/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/working-days-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/salary-converter/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/cgpa-to-percentage/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/date-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/time-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/gpa-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://sheh-calcu.vercel.app/percentage-calculator/</loc>
   </url>
 </urlset>
