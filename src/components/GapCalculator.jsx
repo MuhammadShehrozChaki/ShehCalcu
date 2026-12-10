@@ -173,7 +173,7 @@ export function GapCalculator({ active = true }) {
             <IconRefresh />
             Reset
           </button>
-          <button type="submit" className="btn btn-primary btn-gradient">
+          <button type="submit" className="btn btn-primary">
             Calculate Gaps
           </button>
         </div>

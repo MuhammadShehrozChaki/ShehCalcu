@@ -216,7 +216,7 @@ export function SalaryCalculator({ active = true }) {
             <IconRefresh />
             Reset
           </button>
-          <button type="submit" className="btn btn-primary btn-gradient">
+          <button type="submit" className="btn btn-primary">
             Calculate Increment
           </button>
         </div>

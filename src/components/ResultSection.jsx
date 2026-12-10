@@ -1,5 +1,4 @@
 import { formatDecimalYears, formatDuration } from '../lib/format.js'
-import { IconTrophy } from './Icons.jsx'
 import { ExperienceBreakdown } from './ExperienceBreakdown.jsx'
 
 export function ResultSection({ result }) {
@@ -8,18 +7,24 @@ export function ResultSection({ result }) {
   return (
     <div className="result-grid" id="result">
       <article className="total-card" aria-labelledby="result-heading">
-        <div className="trophy" aria-hidden="true">
-          <IconTrophy />
-        </div>
         <h2 id="result-heading" tabIndex={-1}>
           Your Total Experience
         </h2>
         <p className="result-figure">{formatDuration(total)}</p>
-        <ul className="stat-row">
-          <li>≈ {formatDecimalYears(total.decimalYears)} Years</li>
-          <li>≈ {total.approximateMonths} Months</li>
-          <li>≈ {total.totalDays.toLocaleString('en-US')} Days</li>
-        </ul>
+        <dl className="ledger">
+          <div>
+            <dt>Approx. years</dt>
+            <dd>{formatDecimalYears(total.decimalYears)}</dd>
+          </div>
+          <div>
+            <dt>Approx. months</dt>
+            <dd>{total.approximateMonths.toLocaleString('en-US')}</dd>
+          </div>
+          <div>
+            <dt>Total days</dt>
+            <dd>{total.totalDays.toLocaleString('en-US')}</dd>
+          </div>
+        </dl>
       </article>
       <ExperienceBreakdown result={result} />
     </div>

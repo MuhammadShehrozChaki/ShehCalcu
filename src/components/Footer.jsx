@@ -2,13 +2,6 @@ import { site } from '../content/site.js'
 import { tools } from '../content/tools.js'
 import { LogoMark } from './Icons.jsx'
 
-const navLinks = [
-  { href: '#top', label: 'Home' },
-  { href: '#tools', label: 'Tools' },
-  { href: '#about', label: 'About' },
-  { href: '#faq', label: 'FAQ' },
-]
-
 export function Footer() {
   const year = new Date().getFullYear()
 
@@ -18,43 +11,34 @@ export function Footer() {
         <div className="footer-brand">
           <a className="brand" href="#top">
             <span className="brand-mark">
-              <LogoMark />
+              <LogoMark size={30} />
             </span>
             <span className="brand-name">{site.name}</span>
           </a>
-          <p>{site.tagline}</p>
-          <p className="footer-privacy">
-            Calculator inputs stay in your browser. Theme preference may be saved locally.
+          <p>
+            Calculator inputs stay in your browser. Only the theme choice is saved, on this device.
+          </p>
+          <p className="footer-links">
+            <a href="#about">About</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#faq">FAQ</a>
           </p>
         </div>
 
-        <nav className="footer-nav" aria-label="Footer">
-          <p className="footer-heading">Navigate</p>
-          {navLinks.map((link) => (
-            <a key={link.href} href={link.href}>
-              {link.label}
-            </a>
-          ))}
-        </nav>
-
-        <nav className="footer-nav" aria-label="Calculators">
-          <p className="footer-heading">Calculators</p>
-          {tools.map((tool) => (
-            <a key={tool.id} href={`#${tool.hash}`}>
-              {tool.shortTitle}
-            </a>
-          ))}
-        </nav>
-
-        <nav className="footer-nav" aria-label="Legal">
-          <p className="footer-heading">Legal</p>
-          <a href="#privacy">Privacy</a>
-          <a href="#about">About these tools</a>
+        <nav className="footer-tools" aria-label="All calculators">
+          <p className="footer-heading">All calculators</p>
+          <ul>
+            {tools.map((tool) => (
+              <li key={tool.id}>
+                <a href={`#${tool.hash}`}>{tool.shortTitle}</a>
+              </li>
+            ))}
+          </ul>
         </nav>
       </div>
       <div className="container">
         <p className="copyright">
-          © {year} {site.name}. All rights reserved. Notice-period estimates are not legal advice.
+          © {year} {site.name}. Notice-period and age-limit results are estimates, not legal advice.
         </p>
       </div>
     </footer>
