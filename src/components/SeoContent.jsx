@@ -112,6 +112,47 @@ export function SeoContent() {
             <a href="#tool-cgpa">Open the CGPA to percentage converter</a>
           </p>
 
+          <h3>Date calculator</h3>
+          <p>
+            Days between two dates do not count the end date unless you tick the option, so 1 Jan to 2 Jan
+            is 1 day. Adding months keeps the same day of the month, or the last day of a shorter month:
+            31 Jan plus 1 month is 28 Feb.
+          </p>
+          <p>
+            <a href="#tool-date">Open the date calculator</a>
+          </p>
+
+          <h3>Time calculator</h3>
+          <p>
+            Enter a start and end time and an unpaid break to see hours worked, in hours and minutes and as
+            decimal hours for a timesheet. An end time earlier than the start counts as the next day, so a
+            night shift from 10:00 PM to 6:00 AM is 8 hours.
+          </p>
+          <p>
+            <a href="#tool-time">Open the time calculator</a>
+          </p>
+
+          <h3>GPA calculator</h3>
+          <p>
+            Semester GPA is the sum of grade points times credit hours, divided by total credit hours. Letter
+            grades use the common 4.0 table (A is 4.00, B+ is 3.33, B is 3.00). Universities differ, so you
+            can type the points from your transcript instead. Add your current CGPA and credit hours to see
+            the new CGPA.
+          </p>
+          <p>
+            <a href="#tool-gpa">Open the GPA calculator</a>
+          </p>
+
+          <h3>Percentage calculator</h3>
+          <p>
+            Marks mode divides obtained marks by total marks: 873 out of 1100 is 79.36%. You can also find a
+            percent of a number (15% of 80,000 is 12,000) or the percent change between two values (80,000
+            to 92,000 is a 15% increase).
+          </p>
+          <p>
+            <a href="#tool-percentage">Open the percentage calculator</a>
+          </p>
+
           <h3 id="privacy">Privacy</h3>
           <p>
             Calculator inputs are processed in your browser and are not stored by ExpCalc. Theme preference

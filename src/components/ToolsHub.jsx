@@ -4,12 +4,16 @@ import { AgeCalculator } from './AgeCalculator.jsx'
 import { AnniversaryCalculator } from './AnniversaryCalculator.jsx'
 import { CalculatorPicker } from './CalculatorPicker.jsx'
 import { CgpaCalculator } from './CgpaCalculator.jsx'
+import { DateCalculator } from './DateCalculator.jsx'
 import { DecimalExperienceCalculator } from './DecimalExperienceCalculator.jsx'
 import { ExperienceCalculator } from './ExperienceCalculator.jsx'
 import { GapCalculator } from './GapCalculator.jsx'
+import { GpaCalculator } from './GpaCalculator.jsx'
 import { NoticeCalculator } from './NoticeCalculator.jsx'
+import { PercentageCalculator } from './PercentageCalculator.jsx'
 import { SalaryCalculator } from './SalaryCalculator.jsx'
 import { SalaryConverter } from './SalaryConverter.jsx'
+import { TimeCalculator } from './TimeCalculator.jsx'
 import { WorkingDaysCalculator } from './WorkingDaysCalculator.jsx'
 
 function toolIdFromHash(hash) {
@@ -69,6 +73,10 @@ export function ToolsHub() {
       <WorkingDaysCalculator active={selectedId === TOOL_IDS.workdays} />
       <SalaryConverter active={selectedId === TOOL_IDS.salaryConvert} />
       <CgpaCalculator active={selectedId === TOOL_IDS.cgpa} />
+      <DateCalculator active={selectedId === TOOL_IDS.date} />
+      <TimeCalculator active={selectedId === TOOL_IDS.time} />
+      <GpaCalculator active={selectedId === TOOL_IDS.gpa} />
+      <PercentageCalculator active={selectedId === TOOL_IDS.percentage} />
     </>
   )
 }

@@ -35,12 +35,17 @@ export function Field({ id, label, error, hint, children, ...inputProps }) {
   )
 }
 
-/** Two-option toggle in the same style as the existing calculators. */
+/** Toggle with two or three options, in the same style as the existing calculators. */
 export function Segmented({ legend, options, value, onChange }) {
   return (
     <fieldset className="segmented-field">
       <legend>{legend}</legend>
-      <div className="segmented" role="group" aria-label={legend}>
+      <div
+        className="segmented"
+        role="group"
+        aria-label={legend}
+        style={{ '--segments': options.length }}
+      >
         {options.map((option) => (
           <button
             key={option.value}

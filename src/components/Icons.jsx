@@ -253,3 +253,40 @@ export function IconDecimal({ size = 22 }) {
     </Svg>
   )
 }
+
+export function IconDateCalc({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <rect x="4" y="5" width="16" height="15" rx="2" {...stroke} />
+      <path d="M4 9.5h16M8 3.5v3M16 3.5v3M8 14h3M13 14h3M8 17h3" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconClockCalc({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <circle cx="12" cy="13" r="7.5" {...stroke} />
+      <path d="M12 9.5V13l2.5 1.5M10 3h4" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconGpa({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M6 4h9l3 3v13H6z" {...stroke} />
+      <path d="M9 11h6M9 14.5h6M9 18h3" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconPercent({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M18 6 6 18" {...stroke} />
+      <circle cx="7.5" cy="7.5" r="2.5" {...stroke} />
+      <circle cx="16.5" cy="16.5" r="2.5" {...stroke} />
+    </Svg>
+  )
+}

@@ -5,10 +5,14 @@ import {
   IconCalendar,
   IconCap,
   IconChart,
+  IconClockCalc,
   IconConvert,
+  IconDateCalc,
   IconDecimal,
   IconGap,
+  IconGpa,
   IconNotice,
+  IconPercent,
   IconWorkdays,
 } from './Icons.jsx'
 
@@ -23,6 +27,10 @@ const icons = {
   workdays: IconWorkdays,
   'salary-convert': IconConvert,
   cgpa: IconCap,
+  date: IconDateCalc,
+  time: IconClockCalc,
+  gpa: IconGpa,
+  percentage: IconPercent,
 }
 
 export function CalculatorPicker({ selectedId, onSelect }) {

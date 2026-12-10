@@ -9,17 +9,22 @@ export const TOOL_IDS = {
   decimal: 'decimal',
   salaryConvert: 'salary-convert',
   cgpa: 'cgpa',
+  date: 'date',
+  time: 'time',
+  gpa: 'gpa',
+  percentage: 'percentage',
 }
 
 export const TOOL_GROUPS = [
-  { id: 'dates', title: 'Dates and experience' },
+  { id: 'work', title: 'Experience and job dates' },
+  { id: 'dates', title: 'Date and time' },
   { id: 'pay', title: 'Salary and studies' },
 ]
 
 export const tools = [
   {
     id: TOOL_IDS.experience,
-    group: 'dates',
+    group: 'work',
     title: 'Work Experience Calculator',
     shortTitle: 'Work Experience',
     description: 'Add multiple jobs and calculate total experience in years, months, and days.',
@@ -34,7 +39,7 @@ export const tools = [
   },
   {
     id: TOOL_IDS.anniversary,
-    group: 'dates',
+    group: 'work',
     title: 'Work Anniversary Calculator',
     shortTitle: 'Work Anniversary',
     description: 'Find completed service time, your next work anniversary, and days remaining.',
@@ -64,7 +69,7 @@ export const tools = [
   },
   {
     id: TOOL_IDS.notice,
-    group: 'dates',
+    group: 'work',
     title: 'Notice Period Calculator',
     shortTitle: 'Notice Period',
     description: 'Estimate your last working day from resignation date and notice length.',
@@ -79,7 +84,7 @@ export const tools = [
   },
   {
     id: TOOL_IDS.gap,
-    group: 'dates',
+    group: 'work',
     title: 'Career Gap Calculator',
     shortTitle: 'Career Gap',
     description: 'Measure time between jobs across one or more employment transitions.',
@@ -94,7 +99,7 @@ export const tools = [
   },
   {
     id: TOOL_IDS.decimal,
-    group: 'dates',
+    group: 'work',
     title: 'Experience in Decimal Years',
     shortTitle: 'Decimal Experience',
     description: 'Turn years and months of experience into decimal years for a CV or job form, and back.',
@@ -166,6 +171,66 @@ export const tools = [
     ],
     cta: 'Convert to Percentage',
     hash: 'tool-cgpa',
+  },
+  {
+    id: TOOL_IDS.date,
+    group: 'dates',
+    title: 'Date Calculator',
+    shortTitle: 'Date Calculator',
+    description: 'Count the days between two dates, or add and subtract days, weeks, months, and years.',
+    features: [
+      'Days, weeks, months, and years between dates',
+      'Add or subtract from any date',
+      'Day of the week for the result',
+      'Choose whether the end date counts',
+    ],
+    cta: 'Count Days',
+    hash: 'tool-date',
+  },
+  {
+    id: TOOL_IDS.time,
+    group: 'dates',
+    title: 'Time Calculator',
+    shortTitle: 'Time Calculator',
+    description: 'Find the hours between two times with a break taken off, or add and subtract hours.',
+    features: [
+      'Hours and minutes between two times',
+      'Night shifts past midnight',
+      'Unpaid break taken off',
+      'Decimal hours for timesheets',
+    ],
+    cta: 'Calculate Hours',
+    hash: 'tool-time',
+  },
+  {
+    id: TOOL_IDS.gpa,
+    group: 'pay',
+    title: 'GPA Calculator',
+    shortTitle: 'GPA Calculator',
+    description: 'Work out semester GPA from credit hours and grades, and your new CGPA.',
+    features: [
+      'Letter grades or your own points',
+      'Credit hours per course',
+      'New CGPA from your current one',
+      'Add as many courses as you need',
+    ],
+    cta: 'Calculate GPA',
+    hash: 'tool-gpa',
+  },
+  {
+    id: TOOL_IDS.percentage,
+    group: 'pay',
+    title: 'Percentage Calculator',
+    shortTitle: 'Percentage',
+    description: 'Turn marks into a percentage, find a percent of a number, or a percent change.',
+    features: [
+      'Obtained and total marks',
+      'Percent of any number',
+      'Increase or decrease in percent',
+      'Result you can copy',
+    ],
+    cta: 'Calculate Percentage',
+    hash: 'tool-percentage',
   },
 ]
 

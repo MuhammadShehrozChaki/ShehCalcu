@@ -10,8 +10,8 @@ export function Hero() {
         <div className="hero-copy">
           <h1 id="page-title">Your Career, Calculated.</h1>
           <p className="lede">
-            Ten calculators for job seekers and employees: work experience, age limits for jobs,
-            working days, salary, CGPA and more. Enter your details and see the result straight away.
+            Fourteen calculators for students, job seekers and employees: work experience, age limits
+            for jobs, dates and hours, GPA, percentage, salary and more. Results appear straight away.
           </p>
           <ul className="benefit-list">
             {benefits.map((benefit) => (
