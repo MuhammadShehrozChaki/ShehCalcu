@@ -4,7 +4,7 @@ import { IconClose, IconMenu, LogoMark } from './Icons.jsx'
 import { ThemeToggle } from './ThemeToggle.jsx'
 
 const links = [
-  { href: '#top', label: 'Home', current: true },
+  { href: '#tools', label: 'Calculators' },
   { href: '#about', label: 'About' },
   { href: '#faq', label: 'FAQ' },
 ]
@@ -58,7 +58,6 @@ export function Header() {
               key={link.href}
               ref={index === 0 ? firstLinkRef : undefined}
               href={link.href}
-              aria-current={link.current ? 'page' : undefined}
               onClick={closeMenu}
             >
               {link.label}

@@ -138,7 +138,7 @@ export function ExperienceCalculator({ active = true }) {
             <IconRefresh />
             Clear All
           </button>
-          <button type="submit" className="btn btn-primary btn-gradient">
+          <button type="submit" className="btn btn-primary">
             <IconCalculator />
             Calculate Experience
           </button>

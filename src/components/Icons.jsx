@@ -89,29 +89,11 @@ export function IconCalculator({ size = 18 }) {
   )
 }
 
-export function IconCheck({ size = 16 }) {
-  return (
-    <Svg size={size}>
-      <path d="M5 12.5l4.2 4.2L19 7.5" {...stroke} />
-    </Svg>
-  )
-}
-
 export function IconCopy({ size = 16 }) {
   return (
     <Svg size={size}>
       <rect x="8" y="8" width="11" height="12" rx="2" {...stroke} />
       <path d="M5 15V5.5A1.5 1.5 0 0 1 6.5 4H15" {...stroke} />
-    </Svg>
-  )
-}
-
-export function IconTrophy({ size = 22 }) {
-  return (
-    <Svg size={size}>
-      <path d="M8 4h8v3a4 4 0 0 1-8 0V4z" {...stroke} />
-      <path d="M8 6H5.5A2.5 2.5 0 0 0 8 10.5M16 6h2.5A2.5 2.5 0 0 1 16 10.5" {...stroke} />
-      <path d="M12 11v3M9 20h6M10 16.5h4L15 20H9l1-3.5z" {...stroke} />
     </Svg>
   )
 }
@@ -122,16 +104,6 @@ export function IconClipboard({ size = 20 }) {
       <rect x="6" y="4.5" width="12" height="16" rx="2" {...stroke} />
       <path d="M9 4.5h6V6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V4.5z" {...stroke} />
       <path d="M9 11h6M9 14.5h4" {...stroke} />
-    </Svg>
-  )
-}
-
-export function IconHelp({ size = 20 }) {
-  return (
-    <Svg size={size}>
-      <circle cx="12" cy="12" r="8.5" {...stroke} />
-      <path d="M9.2 9.2a2.8 2.8 0 1 1 3.6 2.7c-.7.3-1.3.9-1.3 1.7V14" {...stroke} />
-      <path d="M12 17h.01" {...stroke} strokeWidth="2.4" />
     </Svg>
   )
 }

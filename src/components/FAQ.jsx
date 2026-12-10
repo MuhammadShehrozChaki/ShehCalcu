@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { faqItems } from '../content/faq.js'
-import { IconHelp, IconPlus } from './Icons.jsx'
+import { IconPlus } from './Icons.jsx'
 
 const PREVIEW = 5
 
@@ -23,14 +23,6 @@ export function FAQ() {
         </div>
 
         <div className="faq-card">
-          <div className="section-heading">
-            <p className="faq-card-title">
-              <span className="heading-icon" aria-hidden="true">
-                <IconHelp />
-              </span>
-              Common questions
-            </p>
-          </div>
           <div className="faq-list">
             {visible.map((item, index) => {
               const open = openIndex === index

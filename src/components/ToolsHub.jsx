@@ -23,12 +23,14 @@ function toolIdFromHash(hash) {
   return getTool(id).id === id ? id : null
 }
 
-function scrollToActiveTool() {
+function scrollToActiveTool({ onlyIfHidden = false } = {}) {
+  const panel = document.getElementById('active-tool')
+  if (!panel) return
+  // The picker sits beside the panel, so a click there only scrolls when the
+  // panel's top has been scrolled out of view.
+  if (onlyIfHidden && panel.getBoundingClientRect().top >= 0) return
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  document.getElementById('active-tool')?.scrollIntoView({
-    behavior: reduceMotion ? 'auto' : 'smooth',
-    block: 'start',
-  })
+  panel.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' })
 }
 
 export function ToolsHub() {
@@ -48,7 +50,7 @@ export function ToolsHub() {
 
   useEffect(() => {
     if (!toolIdFromHash(window.location.hash)) return undefined
-    const frame = window.requestAnimationFrame(scrollToActiveTool)
+    const frame = window.requestAnimationFrame(() => scrollToActiveTool())
     return () => window.cancelAnimationFrame(frame)
   }, [selectedId])
 
@@ -56,27 +58,31 @@ export function ToolsHub() {
     setSelectedId(id)
     const tool = getTool(id)
     window.history.replaceState(null, '', `#${tool.hash}`)
-    window.requestAnimationFrame(scrollToActiveTool)
+    window.requestAnimationFrame(() => scrollToActiveTool({ onlyIfHidden: true }))
   }
 
   return (
-    <>
-      <CalculatorPicker selectedId={selectedId} onSelect={selectTool} />
-      {/* Keep each calculator mounted so inputs/results survive tool switches. */}
-      <ExperienceCalculator active={selectedId === TOOL_IDS.experience} />
-      <AnniversaryCalculator active={selectedId === TOOL_IDS.anniversary} />
-      <SalaryCalculator active={selectedId === TOOL_IDS.salary} />
-      <NoticeCalculator active={selectedId === TOOL_IDS.notice} />
-      <GapCalculator active={selectedId === TOOL_IDS.gap} />
-      <DecimalExperienceCalculator active={selectedId === TOOL_IDS.decimal} />
-      <AgeCalculator active={selectedId === TOOL_IDS.age} />
-      <WorkingDaysCalculator active={selectedId === TOOL_IDS.workdays} />
-      <SalaryConverter active={selectedId === TOOL_IDS.salaryConvert} />
-      <CgpaCalculator active={selectedId === TOOL_IDS.cgpa} />
-      <DateCalculator active={selectedId === TOOL_IDS.date} />
-      <TimeCalculator active={selectedId === TOOL_IDS.time} />
-      <GpaCalculator active={selectedId === TOOL_IDS.gpa} />
-      <PercentageCalculator active={selectedId === TOOL_IDS.percentage} />
-    </>
+    <section className="workspace" id="tools" aria-label="Calculators">
+      <div className="container workspace-grid">
+        <CalculatorPicker selectedId={selectedId} onSelect={selectTool} />
+        <div className="workspace-main">
+          {/* Keep each calculator mounted so inputs/results survive tool switches. */}
+          <ExperienceCalculator active={selectedId === TOOL_IDS.experience} />
+          <AnniversaryCalculator active={selectedId === TOOL_IDS.anniversary} />
+          <SalaryCalculator active={selectedId === TOOL_IDS.salary} />
+          <NoticeCalculator active={selectedId === TOOL_IDS.notice} />
+          <GapCalculator active={selectedId === TOOL_IDS.gap} />
+          <DecimalExperienceCalculator active={selectedId === TOOL_IDS.decimal} />
+          <AgeCalculator active={selectedId === TOOL_IDS.age} />
+          <WorkingDaysCalculator active={selectedId === TOOL_IDS.workdays} />
+          <SalaryConverter active={selectedId === TOOL_IDS.salaryConvert} />
+          <CgpaCalculator active={selectedId === TOOL_IDS.cgpa} />
+          <DateCalculator active={selectedId === TOOL_IDS.date} />
+          <TimeCalculator active={selectedId === TOOL_IDS.time} />
+          <GpaCalculator active={selectedId === TOOL_IDS.gpa} />
+          <PercentageCalculator active={selectedId === TOOL_IDS.percentage} />
+        </div>
+      </div>
+    </section>
   )
 }

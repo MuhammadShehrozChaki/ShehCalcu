@@ -69,7 +69,7 @@ export function FormActions({ onReset, submitLabel }) {
         <IconRefresh />
         Reset
       </button>
-      <button type="submit" className="btn btn-primary btn-gradient">
+      <button type="submit" className="btn btn-primary">
         {submitLabel}
       </button>
     </div>

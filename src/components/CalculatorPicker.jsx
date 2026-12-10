@@ -16,7 +16,7 @@ import {
   IconWorkdays,
 } from './Icons.jsx'
 
-const icons = {
+export const toolIcons = {
   experience: IconCalendar,
   anniversary: IconAnniversary,
   salary: IconChart,
@@ -33,50 +33,64 @@ const icons = {
   percentage: IconPercent,
 }
 
+const grouped = TOOL_GROUPS.map((group) => ({
+  ...group,
+  items: tools.filter((tool) => tool.group === group.id),
+}))
+
+/**
+ * Phones get a native select (one tap, the OS picker lists all 14);
+ * wider screens get the full list beside the calculator.
+ */
 export function CalculatorPicker({ selectedId, onSelect }) {
   return (
-    <section className="section tools-picker" id="tools" aria-labelledby="tools-title">
-      <div className="container">
-        <div className="section-heading section-heading-center">
-          <h2 id="tools-title">Choose Your Calculator</h2>
-          <p>Pick a free career tool. Each calculator keeps its own inputs and results.</p>
-        </div>
+    <div className="picker">
+      <div className="picker-select field">
+        <label htmlFor="picker-select">Calculator</label>
+        <select id="picker-select" value={selectedId} onChange={(event) => onSelect(event.target.value)}>
+          {grouped.map((group) => (
+            <optgroup key={group.id} label={group.title}>
+              {group.items.map((tool) => (
+                <option key={tool.id} value={tool.id}>
+                  {tool.title}
+                </option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+      </div>
 
-        {TOOL_GROUPS.map((group) => (
-          <div className="tool-group" key={group.id}>
-            <h3 className="tool-group-title" id={`tool-group-${group.id}`}>
+      <nav className="picker-list" aria-label="Calculators">
+        {grouped.map((group) => (
+          <div className="picker-group" key={group.id}>
+            <h2 className="picker-group-title" id={`picker-group-${group.id}`}>
               {group.title}
-            </h3>
-            <ul className="tool-grid" aria-labelledby={`tool-group-${group.id}`}>
-              {tools
-                .filter((tool) => tool.group === group.id)
-                .map((tool) => {
-                  const Icon = icons[tool.id]
-                  const selected = tool.id === selectedId
-                  return (
-                    <li key={tool.id}>
-                      <button
-                        type="button"
-                        className={selected ? 'tool-card is-selected' : 'tool-card'}
-                        onClick={() => onSelect(tool.id)}
-                        aria-pressed={selected}
-                        aria-controls="active-tool"
-                      >
-                        <span className="tool-card-icon" aria-hidden="true">
-                          <Icon />
-                        </span>
-                        <span className="tool-card-body">
-                          <span className="tool-card-title">{tool.title}</span>
-                          <span className="tool-card-desc">{tool.description}</span>
-                        </span>
-                      </button>
-                    </li>
-                  )
-                })}
+            </h2>
+            <ul aria-labelledby={`picker-group-${group.id}`}>
+              {group.items.map((tool) => {
+                const Icon = toolIcons[tool.id]
+                const selected = tool.id === selectedId
+                return (
+                  <li key={tool.id}>
+                    <a
+                      href={`#${tool.hash}`}
+                      className={selected ? 'picker-link is-selected' : 'picker-link'}
+                      aria-current={selected ? 'true' : undefined}
+                      onClick={(event) => {
+                        event.preventDefault()
+                        onSelect(tool.id)
+                      }}
+                    >
+                      <Icon size={18} />
+                      <span>{tool.shortTitle}</span>
+                    </a>
+                  </li>
+                )
+              })}
             </ul>
           </div>
         ))}
-      </div>
-    </section>
+      </nav>
+    </div>
   )
 }
