@@ -126,10 +126,6 @@ export function IconClipboard({ size = 20 }) {
   )
 }
 
-
-
-
-
 export function IconHelp({ size = 20 }) {
   return (
     <Svg size={size}>
@@ -206,10 +202,6 @@ export function IconGap({ size = 22 }) {
   )
 }
 
-
-
-
-
 export function IconInfo({ size = 16 }) {
   return (
     <Svg size={size}>
@@ -219,3 +211,45 @@ export function IconInfo({ size = 16 }) {
   )
 }
 
+export function IconAge({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M5 20h14M6 20v-6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6M6 16c2 1 4-1 6 0s4 1 6 0M12 12V9" {...stroke} />
+      <path d="M12 4.5c.8 1 .8 2.2 0 3-.8-.8-.8-2 0-3z" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconWorkdays({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <rect x="4" y="5" width="16" height="15" rx="2" {...stroke} />
+      <path d="M4 9.5h16M8 3.5v3M16 3.5v3M8.5 14.5l2 2 4-4" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconConvert({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M5 8h13l-3-3M19 16H6l3 3" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconCap({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M3 9.5 12 5l9 4.5-9 4.5-9-4.5z" {...stroke} />
+      <path d="M7 11.5V16c1.5 1.3 3.2 2 5 2s3.5-.7 5-2v-4.5M21 9.5V14" {...stroke} />
+    </Svg>
+  )
+}
+
+export function IconDecimal({ size = 22 }) {
+  return (
+    <Svg size={size}>
+      <path d="M5.5 7.5 8 6v12M11.5 18h.01M19 6h-4.5l-.5 5c.8-.5 1.7-.7 2.5-.7a3.6 3.6 0 0 1 0 7.2c-1.2 0-2.3-.5-3-1.4" {...stroke} />
+    </Svg>
+  )
+}

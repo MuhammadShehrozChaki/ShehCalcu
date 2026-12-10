@@ -14,7 +14,7 @@ export function FAQ() {
       <div className="container">
         <div className="faq-intro">
           <h2 id="faq-title">Frequently Asked Questions</h2>
-          <p>Answers about work experience, anniversaries, salary changes, notice periods, and career gaps.</p>
+          <p>Answers about experience, age limits, working days, salary, CGPA, notice periods, and career gaps.</p>
           {!showAll && faqItems.length > PREVIEW ? (
             <button type="button" className="btn btn-secondary" onClick={() => setShowAll(true)}>
               View All FAQs

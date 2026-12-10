@@ -4,11 +4,22 @@ export const TOOL_IDS = {
   salary: 'salary',
   notice: 'notice',
   gap: 'gap',
+  age: 'age',
+  workdays: 'workdays',
+  decimal: 'decimal',
+  salaryConvert: 'salary-convert',
+  cgpa: 'cgpa',
 }
+
+export const TOOL_GROUPS = [
+  { id: 'dates', title: 'Dates and experience' },
+  { id: 'pay', title: 'Salary and studies' },
+]
 
 export const tools = [
   {
     id: TOOL_IDS.experience,
+    group: 'dates',
     title: 'Work Experience Calculator',
     shortTitle: 'Work Experience',
     description: 'Add multiple jobs and calculate total experience in years, months, and days.',
@@ -23,6 +34,7 @@ export const tools = [
   },
   {
     id: TOOL_IDS.anniversary,
+    group: 'dates',
     title: 'Work Anniversary Calculator',
     shortTitle: 'Work Anniversary',
     description: 'Find completed service time, your next work anniversary, and days remaining.',
@@ -37,6 +49,7 @@ export const tools = [
   },
   {
     id: TOOL_IDS.salary,
+    group: 'pay',
     title: 'Salary Increment Calculator',
     shortTitle: 'Salary Increment',
     description: 'Compare current and new salary with increment amount and percentage.',
@@ -51,6 +64,7 @@ export const tools = [
   },
   {
     id: TOOL_IDS.notice,
+    group: 'dates',
     title: 'Notice Period Calculator',
     shortTitle: 'Notice Period',
     description: 'Estimate your last working day from resignation date and notice length.',
@@ -65,6 +79,7 @@ export const tools = [
   },
   {
     id: TOOL_IDS.gap,
+    group: 'dates',
     title: 'Career Gap Calculator',
     shortTitle: 'Career Gap',
     description: 'Measure time between jobs across one or more employment transitions.',
@@ -76,6 +91,81 @@ export const tools = [
     ],
     cta: 'Calculate Gaps',
     hash: 'tool-gap',
+  },
+  {
+    id: TOOL_IDS.decimal,
+    group: 'dates',
+    title: 'Experience in Decimal Years',
+    shortTitle: 'Decimal Experience',
+    description: 'Turn years and months of experience into decimal years for a CV or job form, and back.',
+    features: [
+      '3 years 6 months = 3.50 years',
+      'Decimal back to years and months',
+      'Optional days',
+      'Result you can copy',
+    ],
+    cta: 'Convert',
+    hash: 'tool-decimal',
+  },
+  {
+    id: TOOL_IDS.age,
+    group: 'dates',
+    title: 'Age Calculator for Jobs',
+    shortTitle: 'Age Calculator',
+    description: 'Find exact age on any date, such as an application closing date, and check a job age limit.',
+    features: [
+      'Age in years, months, and days',
+      'Age on a closing date',
+      'Minimum and maximum age check',
+      'Next birthday countdown',
+    ],
+    cta: 'Calculate Age',
+    hash: 'tool-age',
+  },
+  {
+    id: TOOL_IDS.workdays,
+    group: 'dates',
+    title: 'Working Days Calculator',
+    shortTitle: 'Working Days',
+    description: 'Count working days between two dates, leaving out weekends and holidays.',
+    features: [
+      'Both dates included',
+      'Saturday, Sunday, or Friday weekends',
+      'Subtract holidays',
+      'Weekend and total day counts',
+    ],
+    cta: 'Count Working Days',
+    hash: 'tool-workdays',
+  },
+  {
+    id: TOOL_IDS.salaryConvert,
+    group: 'pay',
+    title: 'Salary Converter',
+    shortTitle: 'Salary Converter',
+    description: 'Convert pay between hourly, daily, weekly, monthly, and annual amounts.',
+    features: [
+      'Five pay periods at once',
+      'Your own hours and days per week',
+      'Common world currencies',
+      'Figures you can copy',
+    ],
+    cta: 'Convert Salary',
+    hash: 'tool-salary-convert',
+  },
+  {
+    id: TOOL_IDS.cgpa,
+    group: 'pay',
+    title: 'CGPA to Percentage Converter',
+    shortTitle: 'CGPA to Percentage',
+    description: 'Convert a CGPA on a 4, 5, or 10-point scale into a percentage for job forms.',
+    features: [
+      '4.0, 5.0, and 10.0 scales',
+      'Plain ratio formula',
+      'CBSE rule for 10-point grades',
+      'Shows the formula used',
+    ],
+    cta: 'Convert to Percentage',
+    hash: 'tool-cgpa',
   },
 ]
 
