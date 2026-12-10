@@ -91,7 +91,7 @@ export function AgeCalculator({ active = true }) {
         `Date of birth: ${formatLongDate(result.birthDate)}`,
         `Age on ${formatLongDate(result.asOfDate)}: ${formatDurationLower(result.age)}`,
         message,
-        'Calculated in the browser with ExpCalc.',
+        'Calculated in the browser with CalcRoom.',
       ]
         .filter(Boolean)
         .join('\n')

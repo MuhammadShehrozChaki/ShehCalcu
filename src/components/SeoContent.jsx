@@ -2,11 +2,11 @@ export function SeoContent() {
   return (
     <section className="section seo-section" id="about" aria-labelledby="about-title">
       <div className="container narrow">
-        <h2 id="about-title">About ExpCalc career calculators</h2>
+        <h2 id="about-title">About CalcRoom career calculators</h2>
         <div className="prose">
-          <h3>What is ExpCalc?</h3>
+          <h3>What is CalcRoom?</h3>
           <p>
-            ExpCalc is a free set of career and employment calculators. Use it to calculate years of
+            CalcRoom is a free set of career and employment calculators. Use it to calculate years of
             experience, find a work anniversary date, measure a salary increase percentage, estimate a
             last working day after resignation, or total employment gaps between jobs.
           </p>
@@ -35,7 +35,7 @@ export function SeoContent() {
           <p>
             Choose increment by amount or by percentage. Amount mode adds the raise to your current salary
             (for example 80,000 + 8,000 = 88,000). Percentage mode applies the raise percent (for example
-            80,000 + 20% = 96,000). Currency is for formatting only. ExpCalc does not convert between
+            80,000 + 20% = 96,000). Currency is for formatting only. CalcRoom does not convert between
             currencies.
           </p>
           <p>
@@ -155,7 +155,7 @@ export function SeoContent() {
 
           <h3 id="privacy">Privacy</h3>
           <p>
-            Calculator inputs are processed in your browser and are not stored by ExpCalc. Theme preference
+            Calculator inputs are processed in your browser and are not stored by CalcRoom. Theme preference
             may be saved in local storage so the light or dark look persists. There is no account and no
             server-side storage of employment or salary values.
           </p>

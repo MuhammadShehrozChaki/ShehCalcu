@@ -96,7 +96,7 @@ export function TimeCalculator({ active = true }) {
       { label: 'Break', value: `${result.breakMinutes} minutes` },
     ]
     note = result.overnight ? 'The end time is earlier than the start, so it is counted as the next day.' : null
-    copyText = `${formatClock(result.start)} to ${formatClock(result.end)}${result.overnight ? ' (next day)' : ''}, ${result.breakMinutes} min break: ${figure} (${result.decimalHours} hours). Calculated with ExpCalc.`
+    copyText = `${formatClock(result.start)} to ${formatClock(result.end)}${result.overnight ? ' (next day)' : ''}, ${result.breakMinutes} min break: ${figure} (${result.decimalHours} hours). Calculated with CalcRoom.`
   } else if (result) {
     const verb = result.sign > 0 ? 'plus' : 'minus'
     const amount = `${result.hours} h ${result.minutes} min`
@@ -105,7 +105,7 @@ export function TimeCalculator({ active = true }) {
       { label: 'Day', value: dayLabel(result.dayOffset) },
       { label: 'Calculation', value: `${formatClock(result.start)} ${verb} ${amount}` },
     ]
-    copyText = `${formatClock(result.start)} ${verb} ${amount} = ${figure} (${dayLabel(result.dayOffset).toLowerCase()}). Calculated with ExpCalc.`
+    copyText = `${formatClock(result.start)} ${verb} ${amount} = ${figure} (${dayLabel(result.dayOffset).toLowerCase()}). Calculated with CalcRoom.`
   }
 
   return (

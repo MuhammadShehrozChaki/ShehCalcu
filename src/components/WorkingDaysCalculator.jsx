@@ -64,7 +64,7 @@ export function WorkingDaysCalculator({ active = true }) {
         `Weekend days (${WEEKENDS[values.weekend].label}): ${result.weekendDays}`,
         result.holidays ? `Holidays subtracted: ${result.holidays}` : null,
         `Total days: ${result.totalDays}`,
-        'Calculated in the browser with ExpCalc.',
+        'Calculated in the browser with CalcRoom.',
       ]
         .filter(Boolean)
         .join('\n')

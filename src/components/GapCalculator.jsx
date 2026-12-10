@@ -94,7 +94,7 @@ export function GapCalculator({ active = true }) {
         '',
         `Sum of gaps: ${formatDuration(result.totalGap)} (${result.totalGapDays} days)`,
         'Sum of gaps is not the same as calendar span when jobs overlap or history is incomplete.',
-        'Calculated in the browser with ExpCalc. Dates were not stored.',
+        'Calculated in the browser with CalcRoom. Dates were not stored.',
       ].join('\n')
     : ''
 

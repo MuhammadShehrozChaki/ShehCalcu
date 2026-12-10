@@ -75,7 +75,7 @@ export function SalaryCalculator({ active = true }) {
         period === 'monthly'
           ? `Annualized: ${formatMoney(result.annual.current, result.currency)} → ${formatMoney(result.annual.next, result.currency)}`
           : null,
-        'Amounts are not converted between currencies. Calculated in the browser with ExpCalc.',
+        'Amounts are not converted between currencies. Calculated in the browser with CalcRoom.',
       ]
         .filter(Boolean)
         .join('\n')

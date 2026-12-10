@@ -81,11 +81,11 @@ export function PercentageCalculator({ active = true }) {
       { label: 'Marks', value: `${number(result.obtained)} out of ${number(result.total)}` },
       { label: 'Formula', value: 'Obtained ÷ total × 100' },
     ]
-    copyText = `${number(result.obtained)} out of ${number(result.total)} = ${figure}. Calculated with ExpCalc.`
+    copyText = `${number(result.obtained)} out of ${number(result.total)} = ${figure}. Calculated with CalcRoom.`
   } else if (result?.mode === 'of') {
     figure = number(result.result)
     metrics = [{ label: 'Calculation', value: `${number(result.percent)}% of ${number(result.value)}` }]
-    copyText = `${number(result.percent)}% of ${number(result.value)} = ${figure}. Calculated with ExpCalc.`
+    copyText = `${number(result.percent)}% of ${number(result.value)} = ${figure}. Calculated with CalcRoom.`
   } else if (result) {
     const direction = result.change > 0 ? 'increase' : result.change < 0 ? 'decrease' : 'no change'
     figure = `${result.change > 0 ? '+' : ''}${number(result.change)}%`
@@ -94,7 +94,7 @@ export function PercentageCalculator({ active = true }) {
       { label: 'Difference', value: `${result.difference > 0 ? '+' : ''}${number(result.difference)}` },
       { label: 'From → To', value: `${number(result.from)} → ${number(result.to)}` },
     ]
-    copyText = `${number(result.from)} to ${number(result.to)}: ${figure} (${direction}). Calculated with ExpCalc.`
+    copyText = `${number(result.from)} to ${number(result.to)}: ${figure} (${direction}). Calculated with CalcRoom.`
   }
 
   return (

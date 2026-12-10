@@ -57,7 +57,7 @@ export function CgpaCalculator({ active = true }) {
     ? [
         `CGPA ${result.cgpa} out of ${result.scale} = ${result.percentage.toFixed(2)}%`,
         `Formula: ${result.explanation}`,
-        'Calculated in the browser with ExpCalc. Check your university’s own formula.',
+        'Calculated in the browser with CalcRoom. Check your university’s own formula.',
       ].join('\n')
     : ''
 

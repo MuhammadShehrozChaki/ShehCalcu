@@ -76,7 +76,7 @@ export function GpaCalculator({ active = true }) {
     ? [
         `Semester GPA: ${result.gpa.toFixed(2)} (${result.credits} credit hours)`,
         result.cgpa != null ? `New CGPA: ${result.cgpa.toFixed(2)} (${result.totalCredits} credit hours)` : null,
-        'Calculated with ExpCalc on a 4.0 scale.',
+        'Calculated with CalcRoom on a 4.0 scale.',
       ]
         .filter(Boolean)
         .join('\n')

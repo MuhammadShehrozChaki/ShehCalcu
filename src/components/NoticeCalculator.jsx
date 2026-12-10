@@ -56,7 +56,7 @@ export function NoticeCalculator({ active = true }) {
         `Estimated last working day: ${formatLongDate(result.lastWorkingDay)}`,
         `Calendar span: ${result.totalCalendarDays} days`,
         result.convention,
-        'Public holidays and employer policy can change the actual last day. Not legal advice. Calculated in the browser with ExpCalc.',
+        'Public holidays and employer policy can change the actual last day. Not legal advice. Calculated in the browser with CalcRoom.',
       ].join('\n')
     : ''
 

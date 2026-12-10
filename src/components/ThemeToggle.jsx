@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { IconMoon, IconSun } from './Icons.jsx'
 
+// Key kept from the old ExpCalc name so returning visitors keep their theme.
 const STORAGE_KEY = 'expcalc-theme'
 
 function currentTheme() {

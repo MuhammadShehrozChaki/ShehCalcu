@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sheh-calcu.vercel.app/sitemap.xml
+Sitemap: https://calcroom.pro/sitemap.xml

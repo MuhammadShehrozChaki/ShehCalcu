@@ -84,14 +84,14 @@ export function DecimalExperienceCalculator({ active = true }) {
       { label: 'You Entered', value: label },
       { label: 'Total Months', value: `${result.totalMonths}` },
     ]
-    copyText = `${label} = ${result.decimalYears.toFixed(2)} years (${result.totalMonths} months). Calculated with ExpCalc.`
+    copyText = `${label} = ${result.decimalYears.toFixed(2)} years (${result.totalMonths} months). Calculated with CalcRoom.`
   } else if (result) {
     figure = `${plural(result.years, 'year')}, ${plural(result.months, 'month')}`
     metrics = [
       { label: 'You Entered', value: `${result.input.decimalYears} years` },
       { label: 'Total Months', value: `${result.totalMonths}` },
     ]
-    copyText = `${result.input.decimalYears} years = ${figure} (${result.totalMonths} months). Calculated with ExpCalc.`
+    copyText = `${result.input.decimalYears} years = ${figure} (${result.totalMonths} months). Calculated with CalcRoom.`
   }
 
   return (

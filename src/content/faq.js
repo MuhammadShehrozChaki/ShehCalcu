@@ -1,8 +1,8 @@
 export const faqItems = [
   {
-    question: 'What career calculators does ExpCalc offer?',
+    question: 'What career calculators does CalcRoom offer?',
     answer:
-      'ExpCalc includes fourteen free tools. For work: experience, experience in decimal years, work anniversary, notice period, and career gap. For dates and time: age for jobs, working days, a date calculator, and a time calculator. For pay and studies: salary increment, salary converter, CGPA to percentage, GPA, and percentage. All run in your browser with no account required.',
+      'CalcRoom includes fourteen free tools. For work: experience, experience in decimal years, work anniversary, notice period, and career gap. For dates and time: age for jobs, working days, a date calculator, and a time calculator. For pay and studies: salary increment, salary converter, CGPA to percentage, GPA, and percentage. All run in your browser with no account required.',
   },
   {
     question: 'How do I calculate my total work experience?',
@@ -57,10 +57,10 @@ export const faqItems = [
   {
     question: 'Is my employment or salary data stored?',
     answer:
-      'No. Inputs are processed in your browser and are not stored by ExpCalc. There is no account, and calculator values are not sent to a server.',
+      'No. Inputs are processed in your browser and are not stored by CalcRoom. There is no account, and calculator values are not sent to a server.',
   },
   {
-    question: 'Is ExpCalc free to use?',
+    question: 'Is CalcRoom free to use?',
     answer:
       'Yes. All calculators are free. You do not need to create an account or install an app.',
   },

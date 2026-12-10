@@ -41,7 +41,7 @@ export function buildResultText(result) {
   if (result.overlapAdjusted) {
     lines.push('Overlapping dates were counted once in the total.')
   }
-  lines.push('Calculated in the browser with ExpCalc. Employment details were not stored.')
+  lines.push('Calculated in the browser with CalcRoom. Employment details were not stored.')
   return lines.join('\n')
 }
 

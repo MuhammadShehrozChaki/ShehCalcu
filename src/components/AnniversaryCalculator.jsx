@@ -58,7 +58,7 @@ export function AnniversaryCalculator({ active = true }) {
         `Next anniversary: ${formatLongDate(result.nextAnniversary)}`,
         `Days remaining: ${result.daysRemaining}`,
         result.message,
-        'Calculated in the browser with ExpCalc. Dates were not stored.',
+        'Calculated in the browser with CalcRoom. Dates were not stored.',
       ].join('\n')
     : ''
 

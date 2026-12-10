@@ -101,7 +101,7 @@ export function DateCalculator({ active = true }) {
     ]
       .filter(Boolean)
       .join(' ')
-    copyText = `${formatLongDate(result.start)} to ${formatLongDate(result.end)}: ${figure} (${span}). ${note} Calculated with ExpCalc.`
+    copyText = `${formatLongDate(result.start)} to ${formatLongDate(result.end)}: ${figure} (${span}). ${note} Calculated with CalcRoom.`
   } else if (result) {
     const { years, months, weeks, days } = result.parts
     const amount = [
@@ -119,7 +119,7 @@ export function DateCalculator({ active = true }) {
       { label: 'Calculation', value: `${formatLongDate(result.from)} ${verb} ${amount}` },
     ]
     note = months || years ? 'Adding months keeps the same day, or the last day of a shorter month (31 Jan + 1 month = 28 Feb).' : null
-    copyText = `${formatLongDate(result.from)} ${verb} ${amount} = ${result.weekday}, ${figure}. Calculated with ExpCalc.`
+    copyText = `${formatLongDate(result.from)} ${verb} ${amount} = ${result.weekday}, ${figure}. Calculated with CalcRoom.`
   }
 
   return (

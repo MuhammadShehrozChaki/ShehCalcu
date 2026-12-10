@@ -54,7 +54,7 @@ export function SalaryConverter({ active = true }) {
     ? [
         ...PAY_PERIODS.map((item) => `${item.label}: ${money(result.values[item.id])}`),
         `Based on ${result.hoursPerWeek} hours and ${result.daysPerWeek} days a week, 52 weeks a year.`,
-        'Calculated in the browser with ExpCalc.',
+        'Calculated in the browser with CalcRoom.',
       ].join('\n')
     : ''
 
