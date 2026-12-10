@@ -1,12 +1,5 @@
 import { tools } from '../content/tools.js'
-import {
-  IconAnniversary,
-  IconArrow,
-  IconCalendar,
-  IconChart,
-  IconGap,
-  IconNotice,
-} from './Icons.jsx'
+import { IconAnniversary, IconCalendar, IconChart, IconGap, IconNotice } from './Icons.jsx'
 
 const icons = {
   experience: IconCalendar,
@@ -38,16 +31,12 @@ export function CalculatorPicker({ selectedId, onSelect }) {
                   aria-pressed={selected}
                   aria-controls="active-tool"
                 >
-                  <span className={`tool-badge tool-badge-${tool.badgeTone}`}>{tool.badge}</span>
                   <span className="tool-card-icon" aria-hidden="true">
                     <Icon />
                   </span>
                   <span className="tool-card-body">
                     <span className="tool-card-title">{tool.title}</span>
                     <span className="tool-card-desc">{tool.description}</span>
-                  </span>
-                  <span className="tool-card-go" aria-hidden="true">
-                    <IconArrow size={16} />
                   </span>
                 </button>
               </li>

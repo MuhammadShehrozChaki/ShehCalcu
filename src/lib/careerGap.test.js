@@ -39,6 +39,15 @@ describe('career gaps', () => {
     expect(result.totalGap.totalDays).toBe(31)
   })
 
+  it('carries summed days over 30 into months', () => {
+    const result = calculateCareerGaps([
+      { previousEnd: d('2020-01-01'), nextStart: d('2020-01-31') },
+      { previousEnd: d('2021-01-01'), nextStart: d('2021-01-31') },
+    ])
+    expect(result.totalGap.totalDays).toBe(58)
+    expect(result.totalGap).toMatchObject({ years: 0, months: 1, days: 28 })
+  })
+
   it('validates missing dates', () => {
     const errors = validateTransitions([{ previousEnd: '', nextStart: '2024-01-01' }])
     expect(errors[0].previousEnd).toBeTruthy()

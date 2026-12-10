@@ -12,8 +12,6 @@ export const tools = [
     title: 'Work Experience Calculator',
     shortTitle: 'Work Experience',
     description: 'Add multiple jobs and calculate total experience in years, months, and days.',
-    badge: 'Popular',
-    badgeTone: 'popular',
     features: [
       'Multiple employers in one total',
       'Current job with Present support',
@@ -28,8 +26,6 @@ export const tools = [
     title: 'Work Anniversary Calculator',
     shortTitle: 'Work Anniversary',
     description: 'Find completed service time, your next work anniversary, and days remaining.',
-    badge: 'New',
-    badgeTone: 'new',
     features: [
       'Years, months, and days of service',
       'Next anniversary date',
@@ -44,8 +40,6 @@ export const tools = [
     title: 'Salary Increment Calculator',
     shortTitle: 'Salary Increment',
     description: 'Compare current and new salary with increment amount and percentage.',
-    badge: 'New',
-    badgeTone: 'new',
     features: [
       'Increment by amount or percent',
       'Shows new total salary',
@@ -60,8 +54,6 @@ export const tools = [
     title: 'Notice Period Calculator',
     shortTitle: 'Notice Period',
     description: 'Estimate your last working day from resignation date and notice length.',
-    badge: 'New',
-    badgeTone: 'new',
     features: [
       'Notice length in days',
       'Calendar day counting',
@@ -76,8 +68,6 @@ export const tools = [
     title: 'Career Gap Calculator',
     shortTitle: 'Career Gap',
     description: 'Measure time between jobs across one or more employment transitions.',
-    badge: 'New',
-    badgeTone: 'new',
     features: [
       'Multiple transitions',
       'Gap list in order',

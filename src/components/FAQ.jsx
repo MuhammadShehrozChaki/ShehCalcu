@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { faqItems } from '../content/faq.js'
-import { IconArrow, IconHelp, IconPlus } from './Icons.jsx'
+import { IconHelp, IconPlus } from './Icons.jsx'
 
 const PREVIEW = 5
 
@@ -18,7 +18,6 @@ export function FAQ() {
           {!showAll && faqItems.length > PREVIEW ? (
             <button type="button" className="btn btn-secondary" onClick={() => setShowAll(true)}>
               View All FAQs
-              <IconArrow size={16} />
             </button>
           ) : null}
         </div>

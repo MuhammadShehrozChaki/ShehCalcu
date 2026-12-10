@@ -48,7 +48,7 @@ export function Footer() {
 
         <nav className="footer-nav" aria-label="Legal">
           <p className="footer-heading">Legal</p>
-          <a href="#about">Privacy</a>
+          <a href="#privacy">Privacy</a>
           <a href="#about">About these tools</a>
         </nav>
       </div>

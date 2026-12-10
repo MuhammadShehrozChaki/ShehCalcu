@@ -7,7 +7,7 @@ import {
   validateSalaryInputs,
 } from '../lib/salary.js'
 import { getTool, TOOL_IDS } from '../content/tools.js'
-import { IconArrow, IconChart, IconInfo, IconRefresh } from './Icons.jsx'
+import { IconChart, IconInfo, IconRefresh } from './Icons.jsx'
 import { CopyButton } from './CopyButton.jsx'
 import { ToolShell } from './ToolShell.jsx'
 
@@ -218,7 +218,6 @@ export function SalaryCalculator({ active = true }) {
           </button>
           <button type="submit" className="btn btn-primary btn-gradient">
             Calculate Increment
-            <IconArrow size={16} />
           </button>
         </div>
       </form>

@@ -22,7 +22,7 @@ export const faqItems = [
   {
     question: 'How is salary increment calculated?',
     answer:
-      'Choose Amount or Percentage. With Amount, new salary = current + increment (e.g. 80,000 + 8,000 = 88,000). With Percentage, new salary = current × (1 + percent ÷ 100) (e.g. 80,000 + 20% = 96,000). Currency labels are for formatting only—values are not converted between currencies.',
+      'Choose Amount or Percentage. With Amount, new salary = current + increment (e.g. 80,000 + 8,000 = 88,000). With Percentage, new salary = current × (1 + percent ÷ 100) (e.g. 80,000 + 20% = 96,000). Currency labels are for formatting only. Values are not converted between currencies.',
   },
   {
     question: 'How does the notice period calculator count days?',

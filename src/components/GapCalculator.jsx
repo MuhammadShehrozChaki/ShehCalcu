@@ -7,7 +7,7 @@ import {
 import { parseISODate } from '../lib/experience.js'
 import { formatDuration, formatDurationLower, formatLongDate } from '../lib/format.js'
 import { getTool, TOOL_IDS } from '../content/tools.js'
-import { IconArrow, IconGap, IconInfo, IconPlus, IconRefresh, IconTrash } from './Icons.jsx'
+import { IconGap, IconInfo, IconPlus, IconRefresh, IconTrash } from './Icons.jsx'
 import { CopyButton } from './CopyButton.jsx'
 import { ToolShell } from './ToolShell.jsx'
 
@@ -175,7 +175,6 @@ export function GapCalculator({ active = true }) {
           </button>
           <button type="submit" className="btn btn-primary btn-gradient">
             Calculate Gaps
-            <IconArrow size={16} />
           </button>
         </div>
       </form>
@@ -197,7 +196,7 @@ export function GapCalculator({ active = true }) {
                     ? formatDuration(gap)
                     : gap.type === 'none'
                       ? 'No gap'
-                      : 'Overlap — no gap reported'}
+                      : 'Overlap, no gap reported'}
                 </span>
               </li>
             ))}

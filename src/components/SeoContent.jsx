@@ -35,7 +35,7 @@ export function SeoContent() {
           <p>
             Choose increment by amount or by percentage. Amount mode adds the raise to your current salary
             (for example 80,000 + 8,000 = 88,000). Percentage mode applies the raise percent (for example
-            80,000 + 20% = 96,000). Currency is for formatting only—ExpCalc does not convert between
+            80,000 + 20% = 96,000). Currency is for formatting only. ExpCalc does not convert between
             currencies.
           </p>
           <p>
@@ -62,7 +62,7 @@ export function SeoContent() {
             <a href="#tool-gap">Open the career gap calculator</a>
           </p>
 
-          <h3>Privacy</h3>
+          <h3 id="privacy">Privacy</h3>
           <p>
             Calculator inputs are processed in your browser and are not stored by ExpCalc. Theme preference
             may be saved in local storage so the light or dark look persists. There is no account and no
