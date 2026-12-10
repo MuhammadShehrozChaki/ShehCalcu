@@ -2,7 +2,7 @@ export const faqItems = [
   {
     question: 'What career calculators does ExpCalc offer?',
     answer:
-      'ExpCalc includes ten free tools: work experience, experience in decimal years, work anniversary, age for jobs, working days, notice period, career gap, salary increment, salary converter, and CGPA to percentage. All run in your browser with no account required.',
+      'ExpCalc includes fourteen free tools. For work: experience, experience in decimal years, work anniversary, notice period, and career gap. For dates and time: age for jobs, working days, a date calculator, and a time calculator. For pay and studies: salary increment, salary converter, CGPA to percentage, GPA, and percentage. All run in your browser with no account required.',
   },
   {
     question: 'How do I calculate my total work experience?',
@@ -48,6 +48,11 @@ export const faqItems = [
     question: 'How is CGPA converted to a percentage?',
     answer:
       'There is no single official formula. The tool uses CGPA divided by the scale, times 100 (3.2 out of 4 is 80%). For CBSE results on a 10-point scale it can use CGPA × 9.5. If your university prints its own formula, use that one on official forms.',
+  },
+  {
+    question: 'How is semester GPA calculated?',
+    answer:
+      'Multiply each course’s grade points by its credit hours, add them up, and divide by the total credit hours. For example, A (4.0) in a 3-credit course and B (3.0) in a 3-credit course give (12 + 9) ÷ 6 = 3.5. The GPA Calculator does this and can also update your CGPA.',
   },
   {
     question: 'Is my employment or salary data stored?',
